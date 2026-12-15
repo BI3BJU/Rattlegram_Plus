@@ -1,3 +1,7 @@
+![](./logo.png)
+
+![](./main.jpg)
+
 # Rattlegram Plus
 
 [![License](https://img.shields.io/badge/License-0BSD-blue.svg)](LICENSE)
@@ -10,10 +14,6 @@
 Rattlegram Plus is an Android app that enables short-range text communication via audio modulation/demodulation. It can encode text messages into audible or ultrasonic audio signals and decode these signals from the microphone, enabling point-to-point messaging without Wi‑Fi, Bluetooth, or cellular networks.
 
 This project is a continuation of the original Rattlegram, enhanced with end-to-end encryption, loop beacon, network beacon, and a modern Material Design interface.
-
-![](./logo.png)
-
-![](./main.jpg)
 
 ## Features
 
