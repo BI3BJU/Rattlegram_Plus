@@ -11,7 +11,7 @@ Rattlegram Plus is an Android app that enables short-range text communication vi
 
 This project is a continuation of the original Rattlegram, enhanced with end-to-end encryption, loop beacon, network beacon, and a modern Material Design interface.
 
-![](./logo.jpg)
+![](./logo.png)
 
 ![](./main.jpg)
 
