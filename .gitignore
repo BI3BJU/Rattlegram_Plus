@@ -35,3 +35,8 @@ obj/
 # OS
 .DS_Store
 Thumbs.db
+
+# Signing secrets (local only)
+keystore.properties
+*.jks
+*.keystore

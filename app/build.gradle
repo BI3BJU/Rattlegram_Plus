@@ -2,16 +2,35 @@ plugins {
     id 'com.android.application'
 }
 
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+def keystoreProperties = new Properties()
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withReader("UTF-8") { reader ->
+        keystoreProperties.load(reader)
+    }
+}
+
 android {
     compileSdk = 36
     ndkVersion "28.2.13676358"
+
+    signingConfigs {
+        if (keystorePropertiesFile.exists()) {
+            release {
+                storeFile file(keystoreProperties["storeFile"])
+                storePassword keystoreProperties["storePassword"]
+                keyAlias keystoreProperties["keyAlias"]
+                keyPassword keystoreProperties["keyPassword"]
+            }
+        }
+    }
 
     defaultConfig {
         applicationId "com.bi3bju.rattlegram_plus"
         minSdk 24        // Android 7.0 (API 24) minimum
         targetSdk 36
-        versionCode 19
-        versionName "1.18"
+        versionCode 21
+        versionName "1.18.261216"
 
         externalNativeBuild {
             cmake {
@@ -29,7 +48,7 @@ android {
             crunchPngs false
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig signingConfigs.debug
+            signingConfig keystorePropertiesFile.exists() ? signingConfigs.release : signingConfigs.debug
         }
     }
 
