@@ -15,9 +15,40 @@
         android:layout_weight="1"/>
 
     <View
-        android:id="@+id/divider"
         android:layout_width="match_parent"
-        android:layout_height="1dp"/>
+        android:layout_height="1dp"
+        android:background="@color/thin"/>
+
+    <!-- Optional input level meter (Decoder Settings → Show Input Level) -->
+    <LinearLayout
+        android:id="@+id/level_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="12dp"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:id="@+id/level_bar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="8dp"
+            android:layout_weight="1"
+            android:max="1000"
+            android:contentDescription="@string/input_level" />
+
+        <TextView
+            android:id="@+id/level_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:minWidth="140dp"
+            android:singleLine="true"
+            android:textSize="12sp" />
+    </LinearLayout>
 
     <!-- Bottom bar: beacon button on the left, status text in the middle, compose button on the right -->
     <LinearLayout

@@ -1,15 +1,20 @@
 pluginManagement {
     repositories {
         gradlePluginPortal()
-        maven { url 'https://maven.aliyun.com/repository/google' }
-        maven { url 'https://maven.aliyun.com/repository/central' }
+        google()
+        mavenCentral()
     }
 }
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        maven { url 'https://maven.aliyun.com/repository/google' }
-        maven { url 'https://maven.aliyun.com/repository/central' }
+        google()
+        mavenCentral()
+        // usb-serial-for-android (optional Hamlib rig control) is published on JitPack only
+        maven {
+            url 'https://jitpack.io'
+            content { includeGroup 'com.github.mik3y' }
+        }
     }
 }
 rootProject.name = "Rattlegram plus"

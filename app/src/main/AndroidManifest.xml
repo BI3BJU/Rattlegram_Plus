@@ -3,16 +3,25 @@
 	xmlns:tools="http://schemas.android.com/tools">
 
 	<uses-permission android:name="android.permission.RECORD_AUDIO" />
-	<!-- Network access for APRS-IS -->
-	<uses-permission android:name="android.permission.INTERNET" />
-	<!-- Location for beacon position -->
+	<!-- ========== Optional new-message notifications (asked for only when turned on) ========== -->
+	<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+	<!-- ========== Optional background listening (a foreground service that keeps using the microphone) ========== -->
+	<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+	<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+	<uses-permission android:name="android.permission.WAKE_LOCK" />
+	<!-- ========== Location permissions ========== -->
 	<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 	<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <!-- Storage permissions for Android 9 and below -->
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+	<!-- ========== Network permission (needed by WebView to load maps) ========== -->
+	<uses-permission android:name="android.permission.INTERNET" />
+	<!-- ========== Bluetooth radio audio (BTech UV-Pro / Vero VR-N76) ========== -->
+	<uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+	<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+	<uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+	<!-- ========== Optional Hamlib rig control over a USB serial (CAT) adapter; no permission needed ========== -->
+	<uses-feature android:name="android.hardware.usb.host" android:required="false" />
 
-<application
+	<application
 		android:allowBackup="true"
 		android:dataExtractionRules="@xml/data_extraction_rules"
 		android:fullBackupContent="@xml/backup_rules"
@@ -38,6 +47,15 @@
 				<data android:mimeType="text/plain" />
 			</intent-filter>
 		</activity>
+		<service
+			android:name=".ListenService"
+			android:exported="false"
+			android:foregroundServiceType="microphone" />
+		<!-- QR scanner for the encryption password: follow the phone's orientation instead of forcing landscape -->
+		<activity
+			android:name="com.journeyapps.barcodescanner.CaptureActivity"
+			android:screenOrientation="fullSensor"
+			tools:replace="screenOrientation" />
 	</application>
 
 </manifest>

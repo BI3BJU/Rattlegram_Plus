@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ANSI normal palette only -->
-    <color name="color_black">#000000</color>    <!-- 30 -->
-    <color name="color_red">#800000</color>      <!-- 31 -->
-    <color name="color_green">#008000</color>    <!-- 32 -->
-    <color name="color_yellow">#808000</color>   <!-- 33 -->
-    <color name="color_blue">#000080</color>     <!-- 34 -->
-    <color name="color_magenta">#800080</color>  <!-- 35 -->
-    <color name="color_cyan">#008080</color>     <!-- 36 -->
-    <color name="color_white">#FFFFFF</color>    <!-- 97 -->
+    <color name="black">#FF000000</color>
+    <color name="dark">#FF010101</color>
+    <color name="gray">#FF696969</color>
+    <color name="thin">#FFE0E0E0</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tint">#FF000000</color>
+    <color name="beacon_green">#00E676</color>   <!-- Green shown while the beacon is on -->
+    <!-- Input level meter zones -->
+    <color name="level_silent">#FF9E9E9E</color>
+    <color name="level_low">#FFFFB300</color>
+    <color name="level_good">#FF43A047</color>
+    <color name="level_loud">#FFFB8C00</color>
+    <color name="level_clipping">#FFE53935</color>
 </resources>

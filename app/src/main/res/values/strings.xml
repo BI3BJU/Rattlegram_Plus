@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
-	<string name="app_name" translatable="false">Rattlegram Plus</string>
+<resources>
+	<string name="app_name">Rattlegram Plus</string>
+	<!-- Shorter name for the title bar, where the full name gets cut off -->
+	<string name="app_title">Rattlegram Plus</string>
 	<string name="decoder_settings">Decoder Settings</string>
 	<string name="encoder_settings">Encoder Settings</string>
 	<string name="delete">Delete</string>
@@ -29,15 +31,31 @@
 	<string name="half_second">Half a second</string>
 	<string name="one_second">One second</string>
 	<string name="two_seconds">Two seconds</string>
-	<string name="four_seconds">Four seconds</string>	<string name="fancy_header">Fancy Header</string>	<string name="enable">Enable</string>
+	<string name="four_seconds">Four seconds</string>
+	<string name="eight_seconds">Eight seconds</string>
+	<string name="quarter_minute">Quarter of a min.</string>
+	<string name="half_minute">Half a minute</string>
+	<string name="one_minute">One minute</string>
+	<string name="two_minutes">Two minutes</string>
+	<string name="fancy_header">Fancy Header</string>
+	<string name="repeater_mode">Repeater Mode</string>
+	<string name="delay">Delay</string>
+	<string name="no_delay">No Delay</string>
+	<string name="debounce">Debounce</string>
+	<string name="allow_bouncing">Allow bouncing</string>
+	<string name="night_mode">Night Mode</string>
+	<string name="enable">Enable</string>
 	<string name="disable">Disable</string>
-	<string name="force_quit">Force Quit</string>	<string name="quit">Quit</string>
+	<string name="force_quit">Force Quit</string>
+	<string name="enable_ultrasonic">Enable Ultrasonic</string>
+	<string name="quit">Quit</string>
 	<string name="close">Close</string>
 	<string name="okay">Okay</string>
 	<string name="cancel">Cancel</string>
 	<string name="draft">Draft</string>
 	<string name="discard">Discard</string>
 	<string name="transmit">Transmit</string>
+	<string name="ping">Ping</string>
 	<string name="compose">Compose</string>
 	<string name="compose_message">Compose Message</string>
 	<string name="call_sign">Call Sign</string>
@@ -49,24 +67,26 @@
 	<string name="audio_permission_denied">Microphone access denied. Check permissions.</string>
 	<string name="audio_recording_error">Recording audio failed. Check if access is blocked. Restart device if necessary to gain back access.</string>
 	<string name="listening">Listening</string>
-	<string name="transmitting">Transmitting</string>	<string name="spectrum_analyzer">Spectrum Analyzer</string>
+	<string name="transmitting">Transmitting</string>
+	<string name="ignoring">Ignoring</string>
+	<string name="spectrum_analyzer">Spectrum Analyzer</string>
 	<string name="spectrum_description">Spectrum of audio signal</string>
 	<string name="spectrogram_description">Spectrogram of audio signal</string>
 	<string name="title_line">%1$s - %2$s - %3$s</string>
 	<string name="title_message">%1$s - %2$s - %3$s:\n%4$s</string>
 	<string name="from_status">From %1$s - Mode %2$d - CFO %3$.2f Hz</string>
 	<plurals name="strong_bytes_left">
-		<item quantity="one">Strong mode (16): %d byte left</item>
-		<item quantity="other">Strong mode (16): %d bytes left</item>
-	</plurals>
+    <item quantity="one">Mode 16: %d byte left</item>
+    <item quantity="other">Mode 16: %d bytes left</item>
+</plurals>
 	<plurals name="medium_bytes_left">
-		<item quantity="one">Balanced mode (15): %d byte left</item>
-		<item quantity="other">Balanced mode (15): %d bytes left</item>
-	</plurals>
+    <item quantity="one">Mode 15: %d byte left</item>
+    <item quantity="other">Mode 15: %d bytes left</item>
+</plurals>
 	<plurals name="normal_bytes_left">
-		<item quantity="one">Fast mode (14): %d byte left</item>
-		<item quantity="other">Fast mode (14): %d bytes left</item>
-	</plurals>
+    <item quantity="one">Mode 14: %d byte left</item>
+    <item quantity="other">Mode 14: %d bytes left</item>
+</plurals>
 	<plurals name="over_capacity">
 		<item quantity="one">%d byte over capacity</item>
 		<item quantity="other">%d bytes over capacity</item>
@@ -79,37 +99,32 @@
 	<string name="transmitted">Transmitted</string>
 	<string name="repeated">Repeated</string>
 	<string name="preamble_fail">Preamble failure</string>
-	<string name="preamble_nope" tools:ignore="PluralsCandidate">Mode %1$d unsupported</string>
-	<string name="preamble_ping">Received radio beacon</string>
-	<string name="sent_ping">Sent radio beacon</string>
+	<string name="preamble_nope">Mode %1$d unsupported</string>
+	<string name="preamble_ping">Got ping</string>
+	<string name="sent_ping">Sent ping</string>
 	<string name="heap_error">Not enough memory</string>
 	<string name="decoding_failed">Decoding failed</string>
+	<string name="payload_unknown">Payload unknown</string>
 	<string name="force_quit_prompt">Are you sure you want to force quit the app?</string>
-	<string name="delete_messages_prompt">Are you sure you want to permanently delete all of the messages?</string>	<string name="privacy_policy">Privacy Policy</string>
-	<string name="privacy_policy_text">To be able to decode COFDMTV encoded text messages, Rattlegram Plus needs access to the microphone.
-Having access to the microphone is considered to be a sensitive permission and you have the right to know what Rattlegram Plus does with that access:
+	<string name="delete_messages_prompt">Are you sure you want to permanently delete all of the messages?</string>
+	<string name="enable_ultrasonic_prompt">Are you sure you want to enable transmission at ultrasonic frequencies?
+\n\nWARNING:\nThe higher sampling rates (44.1 and 48 kHz) enable carrier frequencies above 16 kHz for ultrasonic transmissions. Prolonged exposure to high pitched sounds can damage your hearing, even if you can\'t hear them.
+	</string>
+	<string name="privacy_policy">Privacy Policy</string>
+	<string name="privacy_policy_text">To be able to decode COFDMTV encoded text messages, Rattlegram Plus Plus needs access to the microphone.
+Having access to the microphone is considered to be a sensitive permission and you have the right to know what Rattlegram Plus Plus does with that access:
 The data recorded from the microphone is only used to feed the COFDMTV decoder and spectrum analyzer for the visualization of its frequency content.
-Rattlegram Plus uses a very small temporary buffer in volatile memory and constantly overwrites that buffer with new data from the microphone.
+Rattlegram Plus Plus uses a very small temporary buffer in volatile memory and constantly overwrites that buffer with new data from the microphone.
 The resulting text message from the COFDMTV decoder is the only data that gets stored in persistent storage on your device.</string>
 	<string name="about">About Rattlegram Plus</string>
-	<string name="about_text">Rattlegram %1$s\nCopyright 2022 aicodix GmbH
-\n\nRattlegram Plus %1$s\nCopyright 2026 BI3BJU
-\n\nDelete function: forwarding, ultrasound, night mode.
-\n\nAdditional features: contacts, encryption (using new transmission modes 17, 18, 19), network beacon (using APRS-IS server).
-\n\nopen source: https://github.com/BI3BJU
-\n\nPlease read DISCLAIMER at the bottom of this page.
-\n\nRattlegram Plus transmits short text messages as COFDMTV encoded audio and is based on open-source software:
-\n\nOFDM modem implementation and specification:\nhttps://github.com/aicodix/modem\nBSD Zero Clause License
-\n\nPolar list and ordered statistics decoding:\nhttps://github.com/aicodix/code\nBSD Zero Clause License
-\n\nDigital signal processing:\nhttps://github.com/aicodix/dsp\nBSD Zero Clause License
-\n\nFancy header font:\nhttp://terminus-font.sourceforge.net\nSIL Open Font License
-\n\nDISCLAIMER:\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</string>
+	<string name="about_text">Rattlegram Plus %1$s\nCopyright 2026 BI3BJU\n\nModified from Rattlegram Plus Plus by doodlecomms\nhttps://github.com/doodlecomms/Rattlegram_Plus_Plus\n\nBased on Rattlegram Plus by BI3BJU\nhttps://github.com/BI3BJU/Rattlegram_Plus\n\nand on Rattlegram, Copyright 2022 aicodix GmbH\nhttps://github.com/aicodix/rattlegram\n\nReport a problem or suggest a feature:\nhttps://github.com/BI3BJU/Rattlegram_Plus/issues\n\nAdditional features: forwarding, ultrasound, night mode, contacts, encryption (using transmission modes 17, 18, 19), APRS-IS network beacon, quick messages, encrypted pictures, hidden call sign, replay protection, background listening, and rig control.\n\nopen source: https://github.com/BI3BJU/Rattlegram_Plus\n\nPlease read DISCLAIMER at the bottom of this page.\n\nRattlegram transmits short text messages as COFDMTV encoded audio and is based on open-source software:\n\nOFDM modem implementation and specification:\nhttps://github.com/aicodix/modem\nBSD Zero Clause License\n\nPolar list and ordered statistics decoding:\nhttps://github.com/aicodix/code\nBSD Zero Clause License\n\nDigital signal processing:\nhttps://github.com/aicodix/dsp\nBSD Zero Clause License\n\nFancy header font:\nhttp://terminus-font.sourceforge.net\nSIL Open Font License\n\nBluetooth radio audio (SBC codec):\nhttps://github.com/google/libsbc\nApache License 2.0\n\nQR codes:\nhttps://github.com/zxing/zxing\nhttps://github.com/journeyapps/zxing-android-embedded\nApache License 2.0\n\nOptional rig control (Hamlib):\nhttps://github.com/Hamlib/Hamlib\nGNU Lesser General Public License 2.1 or later. Hamlib is included as a separate library (libhamlib.so) with Android patches. Its source, patches and instructions to rebuild and replace it:\nhttps://github.com/doodlecomms/Rattlegram_Plus_Plus/tree/main/hamlib\nhttps://github.com/doodlecomms/hamlib-android\n\nUSB serial (CAT) adapters:\nhttps://github.com/mik3y/usb-serial-for-android\nMIT License, Copyright (c) 2011-2013 Google Inc., Copyright (c) 2013 Mike Wakerly\n\nBTech UV-Pro / Vero VR-N76 Bluetooth protocol details from HTCommander:\nhttps://github.com/Ylianst/HTCommander\n\nDISCLAIMER:\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</string>
 	<string name="base37_characters">(0–9, A-Z)</string>
 
 	<!-- Password -->
 	<string name="password">Password</string>
 	<string name="password_dialog_title">Change Password</string>
 	<string name="generate_random_password">Generate Random Password</string>
+	<string name="password_empty_error">Password cannot be empty</string>
 	<string name="password_length_error">Password UTF-8 byte length must be between 8 and 256</string>
 	<string name="password_updated">Password updated</string>
 	<string name="password_length_hint">Password must be UTF-8 encoded, length 8-256 bytes</string>
@@ -119,14 +134,34 @@ The resulting text message from the COFDMTV decoder is the only data that gets s
 	<string name="encryption_disabled_no_password">Set a password before encrypting</string>
 	<string name="encryption_failed">Encryption failed</string>
 	<string name="encrypted_message_too_long">Encrypted message is too long. Please shorten it.</string>
-	<string name="transmitted_encrypted">Transmitted</string>
-	<string name="received_decrypted">Received</string>
+	<string name="transmitted_encrypted">Transmitted 🔒</string>
+	<string name="received_decrypted">Received 🔒</string>
 
-<!-- ========== Beacon ========== -->
-	<plurals name="beacon_started">
-		<item quantity="one">Beacon started, transmitting every %d minute</item>
-		<item quantity="other">Beacon started, transmitting every %d minutes</item>
+	<plurals name="bytes_left">
+		<item quantity="one">%d byte left</item>
+		<item quantity="other">%d bytes left</item>
 	</plurals>
+	<plurals name="over_capacity_neg">
+		<item quantity="one">%d byte over capacity</item>
+		<item quantity="other">%d bytes over capacity</item>
+	</plurals>
+
+	<!-- ========== Location ========== -->
+	<string name="location_button">Send Location</string>
+	<string name="location_prefix">📍[geo:</string>
+	<string name="location_format">📍[geo:%.6f,%.6f]</string>
+	<string name="open_map">Open Map</string>
+	<string name="location_acquired">Location acquired</string>
+	<string name="location_failed">Failed to get location. Please check GPS or network.</string>
+	<string name="location_permission_denied">Location permission denied</string>
+	<string name="location_service_disabled">Please enable location service</string>
+	<string name="location_fetching">Acquiring location…</string>
+	<string name="location_parse_failed">Failed to parse location</string>
+	<string name="location_format_error">Invalid location format</string>
+	<string name="location_default_label">Location</string>
+	<string name="no_map_or_browser">No map or browser app available</string>
+
+	<!-- ========== Beacon ========== -->
 	<string name="beacon_stopped">Beacon stopped</string>
 
 	<!-- ========== Contacts ========== -->
@@ -135,99 +170,375 @@ The resulting text message from the COFDMTV decoder is the only data that gets s
 	<string name="contact_hint">Long-press empty area to add, long-press item to edit or delete</string>
 	<string name="contact_edit">Edit</string>
 	<string name="contact_call_sign_empty">Call sign cannot be empty</string>
-	<string name="contact_limit_reached">Contact limit (%1$d) reached</string>
+	<string name="contact_limit_reached">Contact limit (100) reached</string>
 	<string name="contact_delete_prompt">Delete this contact?</string>
 	<string name="contact_auto_added_at">Auto-added at %1$s</string>
-	<string name="contact_add">Add</string>
-	<string name="contact_add_hint">Long-press an item to select it, then use Modify or Delete</string>
-	<string name="contact_select_first">Please long-press a contact to select it first</string>
-	<!-- ========== Encrypted modes 17/18/19 ========== -->
-	<plurals name="enc_strong_bytes_left">
-		<item quantity="one">Encrypted strong (19): %d byte left</item>
-		<item quantity="other">Encrypted strong (19): %d bytes left</item>
+	<string name="remember_password">Remember password on this phone</string>
+	<string name="password_remembered">Password updated and remembered on this phone</string>
+	<string name="password_remember_failed">Password updated, but it could not be saved securely on this phone. You will need to enter it again next time.</string>
+	<!-- Acknowledgments -->
+	<string name="acknowledgments">Acknowledgments</string>
+	<string name="ack_off">Off</string>
+	<string name="ack_addressed">Messages addressed to me</string>
+	<string name="ack_all">All messages</string>
+	<string name="ack_enable_addressed_prompt">When a message starting with @your call sign arrives, this phone will automatically transmit a short acknowledgment (\"ACK\" plus a 4-character message ID) a few seconds later. Your radio will transmit on its own. Enable?</string>
+	<string name="ack_enable_all_prompt">This phone will automatically transmit a short acknowledgment for EVERY message it receives. Your radio will transmit on its own, and if several stations do this they may answer at the same time. Enable?</string>
+	<string name="ack_needs_call_sign">Set your call sign first. Acknowledgments are transmitted under your call sign.</string>
+	<string name="ack_sent">Sent acknowledgment</string>
+	<string name="ack_received">✓ Acknowledged by %1$s at %2$s</string>
+	<string name="ack_other">Acknowledged a message (not one of ours)</string>
+	<string name="resend_title">Send Again?</string>
+	<string name="resend">Send</string>
+	<string name="resend_unreadable">This message is still encrypted (this phone does not have its password), so it cannot be sent again.</string>
+	<string name="resend_picture">To send a picture again, tap it and choose Send again.</string>
+	<string name="resend_unencrypted_warning">⚠ No password is set, so this will be sent UNENCRYPTED. Anyone listening can read it.</string>
+	<!-- Pictures -->
+	<string name="picture_button">Picture</string>
+	<string name="picture">Picture</string>
+	<string name="picture_label">📷 Picture</string>
+	<string name="picture_send_title">Send a picture</string>
+	<string name="picture_take">Take a photo</string>
+	<string name="picture_choose">Choose from gallery</string>
+	<string name="picture_size">Size</string>
+	<string name="picture_size_small">Small</string>
+	<string name="picture_size_medium">Medium</string>
+	<string name="picture_size_large">Large</string>
+	<string name="picture_robust">Robust (slower, for weak signals)</string>
+	<string name="picture_encrypt">Encrypt picture</string>
+	<string name="picture_encrypt_no_password">Encrypt picture (set a password first)</string>
+	<string name="picture_info">%1$.1f KB · %2$d parts + %3$d spare · about %4$d:%5$02d min</string>
+	<string name="picture_too_large">Too large to send. Choose a smaller size.</string>
+	<string name="picture_busy">Still transmitting. Try again when it has finished.</string>
+	<string name="picture_load_failed">Could not open that picture</string>
+	<string name="picture_camera_denied">Camera permission is needed to take a photo</string>
+	<string name="picture_sending">Sending part %1$d of %2$d…</string>
+	<string name="picture_sent">Sent in %1$d parts</string>
+	<string name="picture_stopped">Stopped after %1$d of %2$d parts</string>
+	<string name="picture_stop_prompt">Stop sending this picture?</string>
+	<string name="picture_stop">Stop</string>
+	<string name="picture_receiving">📷 Receiving picture… %1$d of %2$d parts needed</string>
+	<string name="picture_locked">🔒 Encrypted picture. Set the matching password, then tap here.</string>
+	<string name="picture_still_locked">Still can\'t open it. Check that the password matches the sender\'s.</string>
+	<string name="picture_corrupt">📷 Picture arrived damaged and could not be shown</string>
+	<string name="picture_missing">Still needs %1$d more part(s). Ask the sender to tap the picture and choose Send again.</string>
+	<string name="picture_incomplete_old">This picture did not arrive completely.</string>
+	<string name="picture_missing_file">The picture file is no longer available</string>
+	<string name="picture_save">Save to gallery</string>
+	<string name="picture_saved">Saved to Pictures/Rattlegram++</string>
+	<string name="picture_save_failed">Could not save the picture</string>
+	<string name="picture_send_again">Send again</string>
+	<!-- Password QR code -->
+	<string name="password_show_qr">Show QR</string>
+	<string name="password_scan_qr">Scan QR</string>
+	<string name="password_paste">Paste</string>
+	<string name="password_qr_title">Password QR code</string>
+	<string name="password_qr_warning">Anyone who scans or photographs this code can read your encrypted messages. Only show it to people you trust.</string>
+	<string name="password_qr_failed">Could not create the QR code</string>
+	<string name="password_scan_prompt">Point the camera at the password QR code</string>
+	<string name="password_scanned">Password filled in from the QR code. Tap Okay to use it.</string>
+	<string name="password_clipboard_empty">Nothing to paste. Copy the password first.</string>
+	<string name="delete_messages_on_close">Delete Messages on Close</string>
+	<string name="delete_messages_on_close_prompt">All messages will be permanently deleted every time the app is closed. Enable this?</string>
+	<string name="hide_call_sign">Hide my call sign in encrypted messages</string>
+	<string name="hide_call_sign_prompt">Encrypted messages, locations, pictures and acknowledgments will show ANONYMOUS on the air. Your call sign is sent inside the encryption, so only stations with the password (and Rattlegram++ 1.2 or later) can see who sent them. Each message loses a few characters to carry it.\n\nOn amateur radio bands, transmissions must identify the station and encryption is generally not allowed. Use this only where it is legal. Enable this?</string>
+	<string name="call_sign_hidden_note">🔒 Call sign hidden (sent as ANONYMOUS)</string>
+	<string name="received_hidden">Received 🔒 (call sign hidden)</string>
+	<string name="app_lock">Lock App on Open</string>
+	<string name="app_lock_title">Unlock Rattlegram++</string>
+	<string name="app_lock_subtitle">Use your fingerprint, face or screen lock</string>
+	<string name="app_locked">Rattlegram++ is locked</string>
+	<string name="unlock">Unlock</string>
+	<string name="app_lock_needs_screen_lock">Set a screen lock (PIN, pattern or password) on this phone first.</string>
+	<string name="app_lock_enabled">App lock is on. Screenshots and the Recent apps preview are blocked.</string>
+	<string name="app_lock_no_screen_lock">App lock is on, but this phone has no screen lock, so the app could not be locked.</string>
+	<string name="wipe_all_data">Wipe All Data</string>
+	<string name="wipe_all_data_prompt">Permanently erase everything Rattlegram++ has stored on this phone: all messages, pictures and locations, the password (typed and saved), your call sign, contacts and all settings. The app will close. This cannot be undone.</string>
+	<string name="wipe">Wipe</string>
+	<plurals name="messages_unlocked">
+		<item quantity="one">%d encrypted message unlocked</item>
+		<item quantity="other">%d encrypted messages unlocked</item>
 	</plurals>
-	<plurals name="enc_medium_bytes_left">
-		<item quantity="one">Encrypted balanced (18): %d byte left</item>
-		<item quantity="other">Encrypted balanced (18): %d bytes left</item>
+	<!-- SALUTE report -->
+	<string name="salute_button">SALUTE Report</string>
+	<string name="salute_title">SALUTE Report</string>
+	<string name="salute_size">S – Size</string>
+	<string name="salute_size_hint">How many (people, vehicles)</string>
+	<string name="salute_activity">A – Activity</string>
+	<string name="salute_activity_hint">What they are doing</string>
+	<string name="salute_location">L – Location</string>
+	<string name="salute_location_hint">Grid, lat/long or landmark</string>
+	<string name="salute_unit">U – Unit</string>
+	<string name="salute_unit_hint">Unit, uniform, markings</string>
+	<string name="salute_time">T – Time</string>
+	<string name="salute_time_hint">When it was seen, e.g. 12:54UTC</string>
+	<string name="salute_equipment">E – Equipment</string>
+	<string name="salute_equipment_hint">Weapons, vehicles, gear</string>
+	<string name="salute_from_gps">From GPS</string>
+	<string name="salute_now">Now</string>
+	<string name="salute_utc">UTC</string>
+	<string name="salute_local">Local</string>
+	<string name="salute_bytes_left">%1$d bytes left</string>
+	<string name="salute_bytes_left_encrypted">%1$d bytes left (encrypted)</string>
+	<string name="salute_bytes_over">%1$d bytes too long. Shorten some fields.</string>
+	<string name="salute_bytes_over_encrypted">%1$d bytes too long for an encrypted message. Shorten some fields.</string>
+	<string name="salute_mgrs_unavailable">MGRS is not available at this latitude; using lat/long</string>
+	<string-array name="salute_location_formats">
+		<item>Lat/Long</item>
+		<item>Maidenhead</item>
+		<item>MGRS</item>
+	</string-array>
+	<!-- Bluetooth radio -->
+	<string name="bluetooth_radio">Bluetooth Radio</string>
+	<!-- Optional Hamlib rig control -->
+	<string name="rig_control">Rig Control (Hamlib)</string>
+	<string name="rig_enable">Enable Hamlib rig control</string>
+	<string name="rig_intro">Optional. Controls a radio through a USB serial (CAT) cable: reads and sets its frequency, and keys it (PTT) for each transmission. Leave this off to use the app as before.</string>
+	<string name="rig_model">Radio model</string>
+	<string name="rig_model_hint">Tap to choose, or type to search (e.g. FT-857)</string>
+	<string name="rig_model_count">Radio model (%1$d supported by Hamlib; tap to see all, or type to search)</string>
+	<string name="rig_device">USB serial (CAT) adapter</string>
+	<string name="rig_no_devices">No USB serial adapter plugged in</string>
+	<string name="rig_baud">Baud rate (must match the radio\'s CAT rate setting)</string>
+	<string name="rig_baud_hint_ft857">FT-857D: set the CAT rate in menu 19 to match the baud rate above. The radio must be in PKT mode to send Rattlegram\'s audio from the DATA jack: set it with the MODE button, or tick \"Put the radio in data mode\" below.</string>
+	<string name="rig_cat_ptt">Key the radio with CAT (PTT)</string>
+	<string name="rig_key_up_delay">Key-up delay (ms)</string>
+	<string name="rig_data_mode">Put the radio in data mode while connected (e.g. FM → PKT), and back afterwards</string>
+	<string name="rig_data_mode_hint">Most radios only transmit audio from their data jack in a data mode (PKT, DIG, USB-D…). Leave this off if your audio goes in through the microphone jack.</string>
+	<string name="rig_voice_mode_note">Connected. The radio is in %1$s: if Rattlegram\'s audio goes in through its data jack, switch it to its data mode (PKT on the FT-857D).</string>
+	<string name="rig_data_mode_none">Connected, but there is no data mode for the radio\'s %1$s mode. Set its data mode by hand.</string>
+	<string name="rig_data_mode_failed">Connected, but the radio could not be put in data mode (%1$s). Set its data mode (e.g. PKT) by hand.</string>
+	<string name="rig_connect">Connect</string>
+	<string name="rig_disconnect">Disconnect</string>
+	<string name="rig_read">Read</string>
+	<string name="rig_set">Set</string>
+	<string name="rig_frequency_hint">Frequency in MHz</string>
+	<string name="rig_frequency">Radio frequency: %1$s</string>
+	<string name="rig_frequency_unknown">Radio frequency: not available</string>
+	<string name="rig_test_ptt">Test PTT (2 s)</string>
+	<string name="tune_title">Tune Radio</string>
+	<string name="tune_button">Tune…</string>
+	<string name="tune_up">Tune up one step</string>
+	<string name="tune_down">Tune down one step</string>
+	<string name="tune_step">Step %1$s</string>
+	<string name="tune_saved">Saved frequencies (tap to tune, long-press to delete)</string>
+	<string name="tune_saved_none">None yet.</string>
+	<string name="tune_save">Save this frequency</string>
+	<string name="tune_save_name">Name (optional), e.g. Simplex</string>
+	<string name="tune_delete_prompt">Delete %1$s from the saved frequencies?</string>
+	<string name="tune_reading">Reading the radio…</string>
+	<string name="tune_tuning">Tuning…</string>
+	<string name="tune_busy">Not while transmitting: wait for the transmission to finish.</string>
+	<string name="rig_test_ptt_prompt">This keys the radio for 2 seconds without audio, so it transmits a carrier. Check the frequency and power, and use an antenna or dummy load. Transmit now?</string>
+	<string name="rig_state_disconnected">Not connected</string>
+	<string name="rig_state_connecting">Connecting…</string>
+	<string name="rig_state_connected">Connected: %1$s</string>
+	<string name="rig_unavailable">Hamlib cannot run on this phone (%1$s).</string>
+	<string name="rig_choose_model">Choose a radio model first.</string>
+	<string name="rig_no_adapter">No matching USB serial adapter is plugged in.</string>
+	<string name="rig_waiting_permission">Allow access to the USB adapter when Android asks.</string>
+	<string name="rig_permission_denied">USB permission was denied, so the radio was not connected.</string>
+	<string name="rig_unplugged">The USB adapter was unplugged; the radio is disconnected.</string>
+	<string name="rig_open_failed">Could not connect to the radio: %1$s. Check the cable, the model and that the baud rate matches the radio\'s CAT setting.</string>
+	<string name="rig_not_connected">The radio is not connected.</string>
+	<string name="rig_bad_frequency">Enter a frequency in MHz, e.g. 145.050</string>
+	<string name="rig_frequency_failed">Frequency: %1$s</string>
+	<string name="rig_set_frequency_unsupported">This radio model cannot be tuned through Hamlib.</string>
+	<string name="rig_ptt_unsupported">This radio model cannot be keyed through Hamlib CAT; turn off \"Key the radio with CAT\".</string>
+	<string name="rig_keying">Keying the radio…</string>
+	<string name="rig_ptt_failed">Not transmitted: the radio could not be keyed (%1$s).</string>
+	<string name="rig_needs_connection">Not transmitted: Hamlib rig control is on, but the radio is not connected. Connect it under Rig Control (Hamlib), or turn Hamlib off.</string>
+	<string name="rig_unkey_failed">Could not unkey the radio (%1$s). Check that it stopped transmitting!</string>
+	<string name="rig_watchdog">The radio stayed keyed too long and was unkeyed for safety.</string>
+	<string name="rig_bt_radio_note">The Bluetooth radio is connected, so transmissions go to it and Hamlib does not key the CAT radio.</string>
+	<string name="radio_connection">Connect / Disconnect</string>
+	<string name="radio_mute_speaker">Mute radio speaker</string>
+	<string name="radio_connected_muted">Connected to %1$s. Its speaker is muted while connected.</string>
+	<string name="radio_disconnected_muted">%1$s disconnected. If its speaker stays silent, turn its volume knob or reconnect.</string>
+	<string name="radio_choose">Choose your radio</string>
+	<string name="radio_connect">Connect</string>
+	<string name="radio_disconnect">Disconnect</string>
+	<string name="radio_connecting">Connecting to %1$s…</string>
+	<string name="radio_connected_to">Connected to %1$s</string>
+	<string name="radio_connected_tip">Connected to %1$s. Tip: you can turn the radio\'s volume all the way down, decoding still works.</string>
+	<string name="radio_listening">Listening via %1$s</string>
+	<string name="radio_disconnected">%1$s disconnected</string>
+	<string name="radio_connect_failed">Could not connect to %1$s. Make sure it is on, and close other apps using it (such as HTCommander).</string>
+	<string name="radio_pair_new">Pair new radio</string>
+	<string name="radio_pair_title">Pair your radio</string>
+	<string name="radio_pair_help">1. Put the BTECH UV-Pro in pairing mode (see the radio\'s manual). Its light flashes red and green while it is in pairing mode.\n\n2. Open Bluetooth settings on this phone and pair the radio. It shows up as UV-PRO.\n\n3. Come back here and choose Bluetooth Radio again.</string>
+	<string name="radio_open_bluetooth_settings">Open Bluetooth settings</string>
+	<string name="radio_bluetooth_off">Turn on Bluetooth first</string>
+	<string name="radio_permission_denied">Bluetooth permission denied</string>
+	<string name="radio_busy">The radio is still transmitting</string>
+	<string name="radio_disconnect_first">Disconnect the Bluetooth radio first</string>
+	<!-- Quick messages -->
+	<string name="quick_messages">Quick Messages</string>
+	<string name="quick_hint">Tap to fill the message box. Hold to edit or delete.</string>
+	<string name="quick_empty">No quick messages. Tap Add to make one.</string>
+	<string name="quick_add">Add</string>
+	<string name="quick_new">New Quick Message</string>
+	<string name="quick_edit">Edit Quick Message</string>
+	<string name="quick_save">Save</string>
+	<string name="quick_label_hint">Button name (optional)</string>
+	<string name="quick_text_hint">Message text</string>
+	<string name="quick_add_location">Add my location</string>
+	<string name="quick_confirm">Ask before sending</string>
+	<string name="quick_send">Send</string>
+	<string name="quick_times_every">times, every</string>
+	<string name="quick_seconds">seconds</string>
+	<string name="quick_repeat_hint">Up to 5 times, 5 to 600 seconds apart. Each one goes out as its own message. Leave room between them for the transmission itself and for replies.</string>
+	<string name="quick_bytes">%1$d of %2$d bytes</string>
+	<string name="quick_bytes_location">%1$d of %2$d bytes, with room for the location</string>
+	<string name="quick_too_long">%1$d bytes too long</string>
+	<string name="quick_needs_content">Type a message or tick Add my location</string>
+	<string name="quick_delete_prompt">Delete the quick message “%1$s”?</string>
+	<string name="quick_send_prompt">Send “%1$s”?</string>
+	<string name="quick_send_detail_location">Your current location is added.</string>
+	<string name="quick_send_detail_encrypted">Sent encrypted.</string>
+	<string name="quick_send_detail_repeats">Sent %1$d times, %2$d seconds apart.</string>
+	<string name="quick_no_location">Could not get your location, so it was filled without it</string>
+	<string name="quick_repeat_pending">Sending again in %1$d s (%2$d of %3$d)</string>
+	<string name="quick_stop_repeats">Stop repeating</string>
+	<string name="quick_repeats_stopped">Repeats stopped</string>
+	<string name="quick_busy">Still transmitting; try again in a moment</string>
+	<!-- Replay protection -->
+	<string name="replay_protection">Replay Protection</string>
+	<string name="replay_explanation">Someone who records one of your encrypted messages cannot read it, but could play the recording again later, for example to repeat an old \"come to the north gate\". With replay protection on, every encrypted message you send carries the time it was sent, hidden inside the encryption. Encrypted messages are then only accepted if they were sent recently, and each one only once.</string>
+	<string name="replay_enable">Reject old and replayed encrypted messages</string>
+	<string name="replay_window_title">Accept messages sent within:</string>
+	<string name="replay_window_choice">%1$s of this phone\'s clock</string>
+	<string name="replay_clock">This phone\'s clock: %1$s UTC</string>
+	<string name="replay_requirements">Turn it on for every station in the group: an encrypted message without a time is rejected, and Rattlegram++ before 1.5 shows a short ~T: code at the start of messages from a station using it. The phones\' clocks must agree to within the time chosen above (time zones do not matter); compare them using the clock shown here. A copy relayed by a repeater shortly after the original is dropped as a repeat. Pictures are not covered.</string>
+	<string name="replay_needs_password">Replay protection only applies to encrypted messages; set a password first (Danger Zone → Password)</string>
+	<string name="replay_no_stamp">Replay protection: no time in message from %1$s</string>
+	<string name="replay_too_old">Replay protection: %1$s, %2$d s too old</string>
+	<string name="replay_from_future">Replay protection: %1$s, %2$d s ahead of clock</string>
+	<string name="replay_replayed">Replay protection: repeat from %1$s</string>
+	<plurals name="replay_not_unlocked">
+		<item quantity="one">%d encrypted message was too old when it arrived and stays locked (replay protection)</item>
+		<item quantity="other">%d encrypted messages were too old when they arrived and stay locked (replay protection)</item>
 	</plurals>
-	<plurals name="enc_fast_bytes_left">
-		<item quantity="one">Encrypted fast (17): %d byte left</item>
-		<item quantity="other">Encrypted fast (17): %d bytes left</item>
-	</plurals>
-	<plurals name="over_capacity_enc">
-		<item quantity="one">%d byte over encrypted capacity (max 134)</item>
-		<item quantity="other">%d bytes over encrypted capacity (max 134)</item>
-	</plurals>
-	<string name="transmitting_encrypted">Transmitting encrypted</string>
-	<string name="encrypted_msg_no_password">Received encrypted message but no password set, ignored</string>
-	<string name="encrypted_msg_decrypt_failed">Received encrypted message but decryption failed, ignored</string>
-	<string name="contact_label">Contacts</string>
-	<!-- Network beacon -->
-	<string name="received_network_beacon">Received network beacon</string>
-	<string name="sent_network_beacon">Transmitted network beacon</string>
-	<string name="beacon_type">Type</string>
-	<string name="beacon_type_direct">Direct</string>
-	<string name="beacon_type_relay">Relay</string>
-	<string name="beacon_freq">Frequency</string>
-	<string name="beacon_tone">Tone</string>
-	<string name="beacon_up_freq">Uplink frequency</string>
-		<string name="beacon_down_freq">Downlink frequency</string>
-	<string name="beacon_distance">Distance</string>
-	<string name="beacon_config_title">Beacon Configuration</string>
-	<string name="beacon_section_voice">Radio beacon</string>
-	<string name="beacon_section_net_send">Network beacon sending</string>
-	<string name="beacon_section_net_recv">Network beacon receiving</string>
-	<string name="beacon_interval_min">Send interval (minutes)</string>
-	<string name="beacon_net_send_enabled">Send network beacon</string>
-	<string name="beacon_send_type">Send type</string>
-	<string name="beacon_position">Position (APRS lat/lon)</string>
-	<string name="beacon_lat">Latitude</string>
-	<string name="beacon_lon">Longitude</string>
-	<string name="beacon_net_recv_enabled">Receive network beacon</string>
-	<string name="beacon_recv_radius_km">Receive radius (km)</string>
-	<string name="beacon_recv_window_min">Time window (minutes)</string>
-	<plurals name="beacon_comment_too_long">
+	<!-- Receive filters -->
+	<string name="receive_filters">Receive Filters</string>
+	<string name="filter_duplicates">Ignore repeated copies</string>
+	<string name="filter_duplicates_hint">The same message from the same station within 10 minutes is shown once, for example when a repeater sends it again.</string>
+	<string name="filter_unencrypted">Ignore unencrypted messages</string>
+	<string name="filter_unencrypted_hint">Only encrypted messages, locations and pictures are shown; unencrypted ones and pings are dropped. Encrypted messages you cannot open yet are kept, so they unlock when you enter the password. Acknowledgments still count.</string>
+	<string name="filter_contacts">Only show messages from my contacts</string>
+	<string name="filter_contacts_hint">Messages from call signs not in Contacts are dropped, and new call signs are no longer added to Contacts on their own. A hidden call sign is checked once the message is decrypted; one you cannot decrypt is dropped.</string>
+	<string name="filter_own_call">Ignore my own call sign</string>
+	<string name="filter_own_call_hint">Drops messages that arrive with your call sign, such as your own message coming back from a repeater.</string>
+	<string name="filter_note">Filtered messages are not shown, acknowledged or relayed by Repeater mode; the status line says why. A call sign is only text the sender typed, so these filters cut clutter but do not prove who sent a message. Only encryption does that.</string>
+	<string name="filter_unencrypted_needs_password">Set a password first (Danger Zone → Password), or every message will be dropped.</string>
+	<string name="filter_contacts_empty">Contacts is empty, so every message will be dropped until you add some.</string>
+	<string name="filtered_duplicate">Ignored a repeated message from %1$s</string>
+	<string name="filtered_unencrypted">Ignored an unencrypted message from %1$s</string>
+	<string name="filtered_not_contact">Ignored a message from %1$s (not in Contacts)</string>
+	<string name="filtered_own_call">Ignored a message with my call sign</string>
+	<!-- New-message notifications -->
+	<string name="notifications">Notifications</string>
+	<string name="notify_messages">Notify on new messages</string>
+	<string name="notify_sound_settings">Sound and vibration…</string>
+	<string name="notify_channel">New messages</string>
+	<string name="notify_channel_description">Messages received while the app is not on screen</string>
+	<string name="notify_new_message">New message</string>
+	<string name="notify_from">Message from %1$s</string>
+	<string name="notify_locked">Encrypted message (needs the password)</string>
+	<string name="notify_picture">📷 Picture</string>
+	<string name="notify_permission_denied">Notification permission denied, so notifications stay off</string>
+	<string name="notify_blocked">Notifications are switched off for this app in Android\'s settings; turn them on there</string>
+	<string name="notify_settings_failed">Could not open the notification settings</string>
+	<!-- Background listening -->
+	<string name="background_listening">Background Listening</string>
+	<string name="background_listen">Keep listening with the screen off</string>
+	<string name="battery_settings">Battery settings…</string>
+	<string name="battery_settings_failed">Could not open the battery settings</string>
+	<string name="background_listening_prompt">The app keeps receiving with the screen off or another app in front, and still sends acknowledgments, repeats and beacons as set. A notification shows while it listens; tap Stop there to stop until you open the app again. Closing the app (swiping it away or Force Quit) stops it too.\n\nIt uses more battery. On some phones (Samsung included) set the app to Unrestricted in Battery settings… so Android does not stop it.\n\nWith App lock on, the lock also asks when you come back after more than a minute away.\n\nEnable this?</string>
+	<string name="background_channel">Background listening</string>
+	<string name="background_channel_description">Shown while the app keeps listening in the background</string>
+	<string name="background_notification_title">Listening in the background</string>
+	<string name="background_notification_text">Rattlegram++ is receiving. Tap to open.</string>
+	<string name="background_stop">Stop</string>
+	<!-- Input level meter -->
+	<string name="show_input_level">Show Input Level</string>
+	<string name="input_level">Input level</string>
+	<string name="level_format">%1$d dB · %2$s</string>
+	<string name="level_silent">Nothing coming in</string>
+	<string name="level_low">Low</string>
+	<string name="level_good">Good</string>
+	<string name="level_loud">Loud</string>
+	<string name="level_clipping">Too loud (clipping)</string>
+    <string name="aprs_call_sign_invalid">Call sign must be 3-9 characters to use APRS beacon</string>
+    <string name="aprs_closed">%1$s closed connection, rotating</string>
+    <string name="aprs_filter_refresh">Position changed, refreshing APRS filter</string>
+    <string name="aprs_no_position">No position fix, network beacon not sent</string>
+    <string name="aprs_receiving">Receiving from %1$s, filter %2$s</string>
+    <string name="aprs_recv_error">Receive error on %1$s: %2$s</string>
+    <string name="aprs_send_error">Network beacon send error: %1$s</string>
+    <string name="aprs_send_failed">Network beacon send failed</string>
+    <string name="beacon_audio_send_enabled">Send radio beacon</string>
+    <string name="beacon_button">Beacon button</string>
+    <plurals name="beacon_comment_too_long">
 		<item quantity="one">Network beacon comment exceeds %d character</item>
 		<item quantity="other">Network beacon comment exceeds %d characters</item>
 	</plurals>
-
-	<string name="beacon_interval_range">Range: 1-10 minutes</string>
-	<string name="beacon_radius_range">Range: 1-100 km</string>
-	<string name="beacon_window_range">Range: 1-1440 minutes</string>
-
-	<string name="beacon_button">Beacon button</string>
-	<string name="call_sign_invalid">Invalid call sign: use 0-9 and A-Z only, no spaces, max 9 chars</string>
-	<string name="beacon_freq_range">Range: 3.000~999.999 MHz</string>
-	<string name="beacon_tone_range">Range: 50.0~300.0 Hz</string>
-
-	<!-- ===== i18n: date/time formats (override per locale) ===== -->
-	<string name="date_time_format">yyyy-MM-dd HH:mm:ss</string>
-	<string name="date_format">yyyy-MM-dd</string>
-	<string name="time_format">HH:mm</string>
-
-	<!-- ===== Network beacon rendering ===== -->
-	<!-- title_line/title_message 的 " - " 分隔符与 MessageAdapter.isSentFailure() 耦合，翻译时不要改动 -->
-	<string name="beacon_header">%1$s - %2$s - %3$s</string>
-	<string name="beacon_field">%1$s: %2$s</string>
-	<string name="beacon_value_mhz">%1$sMHz</string>
-	<string name="beacon_value_hz">%1$sHz</string>
-	<string name="beacon_value_km">%1$d km</string>
-
-	<!-- ===== APRS-IS status messages ===== -->
-	<string name="aprs_send_failed">Network beacon send failed</string>
-	<string name="aprs_send_error">Network beacon send error: %1$s</string>
-	<string name="aprs_receiving">Receiving from %1$s, filter %2$s</string>
-	<string name="aprs_closed">%1$s closed connection, rotating</string>
-	<string name="aprs_recv_error">Receive error on %1$s: %2$s</string>
-	<!-- ===== Beacon: radio toggle & guards ===== -->
-	<string name="beacon_audio_send_enabled">Send radio beacon</string>
-	<string name="beacon_nothing_enabled">No beacon enabled</string>
-	<string name="transmitting_busy">Transmitting, please wait</string>
-	<string name="aprs_no_position">No position fix, network beacon not sent</string>
-	<string name="aprs_filter_refresh">Position changed, refreshing APRS filter</string>
-
-	<!-- ===== APRS beacon call-sign length gate & no-tone display ===== -->
-	<string name="aprs_call_sign_invalid">Call sign must be 3-9 characters to use APRS beacon</string>
-	<string name="beacon_no_tone">No tone</string>
-
+    <string name="beacon_config_title">Beacon Configuration</string>
+    <string name="beacon_distance">Distance</string>
+    <string name="beacon_down_freq">Downlink frequency</string>
+    <string name="beacon_field">%1$s: %2$s</string>
+    <string name="beacon_freq">Frequency</string>
+    <string name="beacon_freq_range">Range: 3.000~999.999 MHz</string>
+    <string name="beacon_header">%1$s - %2$s - %3$s</string>
+    <string name="beacon_interval_min">Send interval (minutes)</string>
+    <string name="beacon_interval_range">Range: 1-10 minutes</string>
+    <string name="beacon_lat">Latitude</string>
+    <string name="beacon_lon">Longitude</string>
+    <string name="beacon_net_recv_enabled">Receive network beacon</string>
+    <string name="beacon_net_send_enabled">Send network beacon</string>
+    <string name="beacon_no_tone">No tone</string>
+    <string name="beacon_nothing_enabled">No beacon enabled</string>
+    <string name="beacon_position">Position (APRS lat/lon)</string>
+    <string name="beacon_radius_range">Range: 1-20000 km</string>
+    <string name="beacon_recv_radius_km">Receive radius (km)</string>
+    <string name="beacon_recv_window_min">Time window (minutes)</string>
+    <string name="beacon_section_net_recv">Network beacon receiving</string>
+    <string name="beacon_section_net_send">Network beacon sending</string>
+    <string name="beacon_section_voice">Radio beacon</string>
+    <string name="beacon_send_type">Send type</string>
+    <plurals name="beacon_started">
+		<item quantity="one">Beacon started, transmitting every %d minute</item>
+		<item quantity="other">Beacon started, transmitting every %d minutes</item>
+	</plurals>
+    <string name="beacon_tone">Tone</string>
+    <string name="beacon_tone_range">Range: 50.0~300.0 Hz</string>
+    <string name="beacon_type">Type</string>
+    <string name="beacon_type_direct">Direct</string>
+    <string name="beacon_type_relay">Relay</string>
+    <string name="beacon_up_freq">Uplink frequency</string>
+    <string name="beacon_value_hz">%1$sHz</string>
+    <string name="beacon_value_km">%1$d km</string>
+    <string name="beacon_value_mhz">%1$sMHz</string>
+    <string name="beacon_window_range">Range: 10-1440 minutes</string>
+    <string name="call_sign_invalid">Invalid call sign: use 0-9 and A-Z only, no spaces, max 9 chars</string>
+    <string name="date_format">yyyy-MM-dd</string>
+    <string name="received_network_beacon">Received network beacon</string>
+    <string name="sent_network_beacon">Transmitted network beacon</string>
+    <string name="time_format">HH:mm</string>
+    <plurals name="enc_strong_bytes_left">
+    <item quantity="one">Enc 19: %d byte left</item>
+    <item quantity="other">Enc 19: %d bytes left</item>
+</plurals>
+    <plurals name="enc_medium_bytes_left">
+    <item quantity="one">Enc 18: %d byte left</item>
+    <item quantity="other">Enc 18: %d bytes left</item>
+</plurals>
+    <plurals name="enc_fast_bytes_left">
+    <item quantity="one">Enc 17: %d byte left</item>
+    <item quantity="other">Enc 17: %d bytes left</item>
+</plurals>
+    <plurals name="over_capacity_enc">
+		<item quantity="one">%d byte over (max 134)</item>
+		<item quantity="other">%d bytes over (max 134)</item>
+	</plurals>
+<string name="encrypt_short">Encrypt</string>
 </resources>

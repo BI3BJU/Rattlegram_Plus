@@ -10,5 +10,6 @@
         android:layout_height="wrap_content"
         android:padding="12dp"
         android:textAppearance="?android:attr/textAppearanceListItem"
-        android:maxWidth="300dp" />
+        android:maxWidth="300dp"
+        android:textColor="@color/black" />
 </FrameLayout>

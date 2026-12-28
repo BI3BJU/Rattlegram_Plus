@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="4dp">
+    android:fadeScrollbars="false"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp">
 
     <!-- Send interval: moved to the very top -->
     <LinearLayout
@@ -36,10 +42,12 @@
         android:textSize="10sp"
         android:paddingBottom="1dp" />
 
-    <Space
+    <View
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_height="1dp"
+        android:background="#888888"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp" />
 
     <!-- Block 1: Voice beacon -->
     <TextView
@@ -61,11 +69,6 @@
         android:background="#888888"
         android:layout_marginTop="2dp"
         android:layout_marginBottom="2dp" />
-
-    <Space
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
 
     <!-- Block 2: Network beacon sending -->
     <TextView
@@ -306,11 +309,6 @@
         android:layout_marginTop="2dp"
         android:layout_marginBottom="2dp" />
 
-    <Space
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
-
     <!-- Block 3: Network beacon receiving -->
     <TextView
         android:layout_width="match_parent"
@@ -381,9 +379,6 @@
         android:text="@string/beacon_window_range"
         android:textSize="10sp"
         android:paddingBottom="1dp" />
+    </LinearLayout>
+</ScrollView>
 
-    <Space
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
-</LinearLayout>

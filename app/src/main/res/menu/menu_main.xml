@@ -13,7 +13,8 @@
     <!-- Contacts button, placed to the right of the call sign -->
     <item
         android:id="@+id/action_contacts"
-        android:title="@string/contact_label"
+        android:icon="@drawable/ic_baseline_contacts_24"
+        android:title="@string/contacts"
         app:showAsAction="always" />
 
     <!-- Encoder settings -->
@@ -101,6 +102,69 @@
                 </menu>
             </item>
             <item android:id="@+id/action_show_spectrum" android:title="@string/spectrum_analyzer" />
+            <item android:id="@+id/action_show_level" android:title="@string/show_input_level" android:checkable="true" />
+        </menu>
+    </item>
+
+    <!-- Repeater mode -->
+    <!-- Automatic acknowledgments -->
+    <item android:title="@string/acknowledgments">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/action_ack_off" android:title="@string/ack_off" />
+                <item android:id="@+id/action_ack_addressed" android:title="@string/ack_addressed" />
+                <item android:id="@+id/action_ack_all" android:title="@string/ack_all" />
+            </group>
+        </menu>
+    </item>
+
+    <!-- Bluetooth radio (BTech UV-Pro / Vero VR-N76) -->
+    <item android:title="@string/bluetooth_radio">
+        <menu>
+            <item android:id="@+id/action_bluetooth_radio" android:title="@string/radio_connection" />
+            <item android:id="@+id/action_radio_mute_speaker" android:title="@string/radio_mute_speaker" android:checkable="true" />
+        </menu>
+    </item>
+
+    <!-- Optional Hamlib rig control (CAT frequency and PTT); off by default -->
+    <item android:id="@+id/action_rig_control" android:title="@string/rig_control" />
+
+    <item android:title="@string/repeater_mode">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/action_enable_repeater_mode" android:title="@string/enable" />
+                <item android:id="@+id/action_disable_repeater_mode" android:title="@string/disable" />
+            </group>
+            <item android:title="@string/delay">
+                <menu>
+                    <group android:checkableBehavior="single">
+                        <item android:id="@+id/action_set_repeater_no_delay" android:title="@string/no_delay" />
+                        <item android:id="@+id/action_set_repeater_delay_one_second" android:title="@string/one_second" />
+                        <item android:id="@+id/action_set_repeater_delay_two_seconds" android:title="@string/two_seconds" />
+                        <item android:id="@+id/action_set_repeater_delay_four_seconds" android:title="@string/four_seconds" />
+                        <item android:id="@+id/action_set_repeater_delay_eight_seconds" android:title="@string/eight_seconds" />
+                    </group>
+                </menu>
+            </item>
+            <item android:title="@string/debounce">
+                <menu>
+                    <group android:checkableBehavior="single">
+                        <item android:id="@+id/action_set_repeater_allow_bouncing" android:title="@string/allow_bouncing" />
+                        <item android:id="@+id/action_set_repeater_debounce_quarter_minute" android:title="@string/quarter_minute" />
+                        <item android:id="@+id/action_set_repeater_debounce_half_minute" android:title="@string/half_minute" />
+                        <item android:id="@+id/action_set_repeater_debounce_one_minute" android:title="@string/one_minute" />
+                        <item android:id="@+id/action_set_repeater_debounce_two_minutes" android:title="@string/two_minutes" />
+                    </group>
+                </menu>
+            </item>
+        </menu>
+    </item>
+
+    <!-- Night mode -->
+    <item android:title="@string/night_mode">
+        <menu>
+            <item android:id="@+id/action_enable_night_mode" android:title="@string/enable" />
+            <item android:id="@+id/action_disable_night_mode" android:title="@string/disable" />
         </menu>
     </item>
 
@@ -108,8 +172,28 @@
     <item android:title="@string/danger_zone">
         <menu>
             <item android:id="@+id/action_delete_messages" android:title="@string/delete_messages" />
+            <item android:id="@+id/action_delete_on_close" android:title="@string/delete_messages_on_close" android:checkable="true" />
+            <item android:id="@+id/action_app_lock" android:title="@string/app_lock" android:checkable="true" />
+            <item android:id="@+id/action_enable_ultrasonic" android:title="@string/enable_ultrasonic" />
             <item android:id="@+id/action_force_quit" android:title="@string/force_quit" />
             <item android:id="@+id/action_password" android:title="@string/password" />
+            <item android:id="@+id/action_replay_protection" android:title="@string/replay_protection" />
+        </menu>
+    </item>
+
+    <item android:id="@+id/action_receive_filters" android:title="@string/receive_filters" />
+
+    <item android:title="@string/notifications">
+        <menu>
+            <item android:id="@+id/action_notify_messages" android:title="@string/notify_messages" android:checkable="true" />
+            <item android:id="@+id/action_notify_settings" android:title="@string/notify_sound_settings" />
+        </menu>
+    </item>
+
+    <item android:title="@string/background_listening">
+        <menu>
+            <item android:id="@+id/action_background_listening" android:title="@string/background_listen" android:checkable="true" />
+            <item android:id="@+id/action_battery_settings" android:title="@string/battery_settings" />
         </menu>
     </item>
 

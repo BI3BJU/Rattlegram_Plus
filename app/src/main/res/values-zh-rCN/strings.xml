@@ -1,224 +1,510 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-	<string name="decoder_settings">解码器设置</string>
-	<string name="encoder_settings">编码器设置</string>
-	<string name="delete">删除</string>
-	<string name="delete_messages">删除消息</string>
-	<string name="danger_zone">危险区域</string>
-	<string name="sample_rate">采样率</string>
-	<string name="rate_8000">8 kHz</string>
-	<string name="rate_16000">16 kHz</string>
-	<string name="rate_32000">32 kHz</string>
-	<string name="rate_44100">44.1 kHz</string>
-	<string name="rate_48000">48 kHz</string>
-	<string name="channel_select">通道选择</string>
-	<string name="channel_default">默认</string>
-	<string name="channel_first">第一</string>
-	<string name="channel_second">第二</string>
-	<string name="channel_summation">求和</string>
-	<string name="channel_analytic">解析</string>
-	<string name="audio_source">音频源</string>
-	<string name="source_default">默认</string>
-	<string name="source_microphone">麦克风</string>
-	<string name="source_camcorder">摄像机</string>
-	<string name="source_voice_recognition">语音识别</string>
-	<string name="source_unprocessed">未处理</string>
-	<string name="leading_noise">前导噪声</string>
-	<string name="quarter_second">四分之一秒</string>
-	<string name="half_second">半秒</string>
-	<string name="one_second">一秒</string>
-	<string name="two_seconds">两秒</string>
-	<string name="four_seconds">四秒</string>	<string name="fancy_header">花式报头</string>	<string name="enable">启用</string>
-	<string name="disable">禁用</string>
-	<string name="force_quit">强制退出</string>	<string name="quit">退出</string>
-	<string name="close">关闭</string>
-	<string name="okay">确定</string>
-	<string name="cancel">取消</string>
-	<string name="draft">草稿</string>
-	<string name="discard">丢弃</string>
-	<string name="transmit">发送</string>
-	<string name="compose">编写</string>
-	<string name="compose_message">编写消息</string>
-	<string name="call_sign">呼号</string>
-	<string name="call_hint">在此输入您的呼号</string>
-	<string name="message_hint">在此输入您的消息</string>
-	<string name="carrier_frequency">载波频率</string>
-	<string name="audio_init_failed">音频初始化失败。请尝试其他设置。强制退出并重启也可能有帮助。</string>
-	<string name="audio_setup_failed">音频设置失败。请尝试其他设置。</string>
-	<string name="audio_permission_denied">麦克风访问被拒绝。请检查权限。</string>
-	<string name="audio_recording_error">录音失败。请检查访问是否被阻止。如有必要，请重启设备以恢复访问。</string>
-	<string name="listening">正在监听</string>
-	<string name="transmitting">正在发送</string>	<string name="spectrum_analyzer">频谱分析仪</string>
-	<string name="spectrum_description">音频信号频谱</string>
-	<string name="spectrogram_description">音频信号频谱图</string>
-	<string name="title_line">%1$s - %2$s - %3$s</string>
-	<string name="title_message">%1$s - %2$s - %3$s:\n%4$s</string>
-	<string name="from_status">来自 %1$s - 模式 %2$d - CFO %3$.2f Hz</string>
-	<plurals name="strong_bytes_left">
-		<item quantity="other">强力模式(16)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="medium_bytes_left">
-		<item quantity="other">均衡模式(15)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="normal_bytes_left">
-		<item quantity="other">快速模式(14)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="over_capacity">
+    <string name="app_name">Rattlegram Plus</string>
+    <string name="app_title">Rattlegram Plus</string>
+<string name="decoder_settings">解码器设置</string>
+<string name="encoder_settings">编码器设置</string>
+<string name="delete">删除</string>
+<string name="delete_messages">删除消息</string>
+<string name="danger_zone">危险区域</string>
+<string name="sample_rate">采样率</string>
+<string name="rate_8000">8 kHz</string>
+<string name="rate_16000">16 kHz</string>
+<string name="rate_32000">32 kHz</string>
+<string name="rate_44100">44.1 kHz</string>
+<string name="rate_48000">48 kHz</string>
+<string name="channel_select">通道选择</string>
+<string name="channel_default">默认</string>
+<string name="channel_first">第一</string>
+<string name="channel_second">第二</string>
+<string name="channel_summation">求和</string>
+<string name="channel_analytic">解析</string>
+<string name="audio_source">音频源</string>
+<string name="source_default">默认</string>
+<string name="source_microphone">麦克风</string>
+<string name="source_camcorder">摄像机</string>
+<string name="source_voice_recognition">语音识别</string>
+<string name="source_unprocessed">未处理</string>
+<string name="leading_noise">前导噪声</string>
+<string name="quarter_second">四分之一秒</string>
+<string name="half_second">半秒</string>
+<string name="one_second">一秒</string>
+<string name="two_seconds">两秒</string>
+<string name="four_seconds">四秒</string>
+    <string name="eight_seconds">八秒</string>
+    <string name="quarter_minute">四分之一分钟</string>
+    <string name="half_minute">半分钟</string>
+    <string name="one_minute">一分钟</string>
+    <string name="two_minutes">两分钟</string>
+<string name="fancy_header">花式报头</string>
+    <string name="repeater_mode">中继模式</string>
+    <string name="delay">延迟</string>
+    <string name="no_delay">无延迟</string>
+    <string name="debounce">防抖</string>
+    <string name="allow_bouncing">允许抖动</string>
+    <string name="night_mode">夜间模式</string>
+<string name="enable">启用</string>
+<string name="disable">禁用</string>
+<string name="force_quit">强制退出</string>
+    <string name="enable_ultrasonic">启用超声波</string>
+<string name="quit">退出</string>
+<string name="close">关闭</string>
+<string name="okay">确定</string>
+<string name="cancel">取消</string>
+<string name="draft">草稿</string>
+<string name="discard">丢弃</string>
+<string name="transmit">发送</string>
+    <string name="ping">信标</string>
+<string name="compose">编写</string>
+<string name="compose_message">编写消息</string>
+<string name="call_sign">呼号</string>
+<string name="call_hint">在此输入您的呼号</string>
+<string name="message_hint">在此输入您的消息</string>
+<string name="carrier_frequency">载波频率</string>
+<string name="audio_init_failed">音频初始化失败。请尝试其他设置。强制退出并重启也可能有帮助。</string>
+<string name="audio_setup_failed">音频设置失败。请尝试其他设置。</string>
+<string name="audio_permission_denied">麦克风访问被拒绝。请检查权限。</string>
+<string name="audio_recording_error">录音失败。请检查访问是否被阻止。如有必要，请重启设备以恢复访问。</string>
+<string name="listening">正在监听</string>
+<string name="transmitting">正在发送</string>
+    <string name="ignoring">忽略中</string>
+<string name="spectrum_analyzer">频谱分析仪</string>
+<string name="spectrum_description">音频信号频谱</string>
+<string name="spectrogram_description">音频信号频谱图</string>
+<string name="title_line">%1$s - %2$s - %3$s</string>
+<string name="title_message">%1$s - %2$s - %3$s:\n%4$s</string>
+<string name="from_status">来自 %1$s - 模式 %2$d - CFO %3$.2f Hz</string>
+    <plurals name="strong_bytes_left">
+        <item quantity="one">模式16：剩余%d字节</item>
+        <item quantity="other">模式16：剩余%d字节</item>
+    </plurals>
+    <plurals name="medium_bytes_left">
+        <item quantity="one">模式15：剩余%d字节</item>
+        <item quantity="other">模式15：剩余%d字节</item>
+    </plurals>
+    <plurals name="normal_bytes_left">
+        <item quantity="one">模式14：剩余%d字节</item>
+        <item quantity="other">模式14：剩余%d字节</item>
+    </plurals>
+<plurals name="over_capacity">
 		<item quantity="other">超出容量 %d 字节</item>
 	</plurals>
-	<plurals name="bits_flipped">
+<plurals name="bits_flipped">
 		<item quantity="other">已纠正 %d 个比特翻转</item>
 	</plurals>
-	<string name="received">已接收</string>
-	<string name="transmitted">已发送</string>
-	<string name="repeated">已重复</string>
-	<string name="preamble_fail">前导码失败</string>
-	<string name="preamble_nope">模式 %1$d 不受支持</string>
-	<string name="preamble_ping">收到无线电信标</string>
-	<string name="sent_ping">已发送无线电信标</string>
-	<string name="heap_error">内存不足</string>
-	<string name="decoding_failed">解码失败</string>
-	<string name="force_quit_prompt">您确定要强制退出应用吗？</string>
-	<string name="delete_messages_prompt">您确定要永久删除所有消息吗？</string>	<string name="privacy_policy">隐私政策</string>
-	<string name="privacy_policy_text">为了解码 COFDMTV 编码的文本消息，Rattlegram Plus需要访问麦克风。
-访问麦克风被视为敏感权限，您有权知道 Rattlegram Plus如何使用该访问权限：
-从麦克风录制的数据仅用于馈送 COFDMTV 解码器和频谱分析仪，以可视化其频率内容。
-Rattlegram Plus 使用易失性内存中的非常小的临时缓冲区，并不断用来自麦克风的新数据覆盖该缓冲区。
-COFDMTV 解码器生成的文本消息是唯一存储在设备持久存储中的数据。</string>
-	<string name="about">关于 Rattlegram Plus</string>
-	<string name="about_text">Rattlegram %1$s\nCopyright 2022 aicodix GmbH
-\n\nRattlegram Plus %1$s\nCopyright 2026 BI3BJU
-\n\n删除功能：转发，超声波，夜间模式。
-\n\n增加功能：联系人，加密（使用新增传输模式17，18，19），网络信标（使用APRS-IS服务器）。
-\n\n开源：https://github.com/BI3BJU
-\n\nQQ：2875106324
-\n\nQQ群：1073967333
-\n\n建议频率：50.800，146.800，432.800MHz。
-\n\n请阅读本页底部的免责声明。
-\n\nRattlegram Plus将短文本消息作为 COFDMTV 编码音频传输，并基于开源软件：
-\n\nOFDM 调制解调器实现和规范：\nhttps://github.com/aicodix/modem\nBSD Zero Clause License
-\n\nPolar 列表和有序统计解码：\nhttps://github.com/aicodix/code\nBSD Zero Clause License
-\n\n数字信号处理：\nhttps://github.com/aicodix/dsp\nBSD Zero Clause License
-\n\n花式报头字体：\nhttp://terminus-font.sourceforge.net\nSIL Open Font License
-\n\n免责声明：\n本软件按“原样”提供，作者不对本软件作出任何保证，包括对适销性和特定用途适用性的所有默示保证。在任何情况下，作者均不对任何特殊、直接、间接或后果性损害或任何因使用、数据或利润损失而导致的损害承担责任，无论是基于合同、过失或其他侵权行为，还是因使用或执行本软件而产生或与之相关。</string>
-	<string name="base37_characters">（0–9，A-Z）</string>
-
-	<!-- 密码 -->
-	<string name="password">密码</string>
-	<string name="password_dialog_title">修改密码</string>
-	<string name="generate_random_password">生成随机密码</string>
-	<string name="password_length_error">密码 UTF-8 字节长度必须在 8 到 256 之间</string>
-	<string name="password_updated">密码已更新</string>
-	<string name="password_length_hint">密码须为 UTF-8 编码，长度 8-256 字节</string>
-
-	<!-- 加密 -->
-	<string name="encrypt_message">加密消息</string>
-	<string name="encryption_disabled_no_password">请先设置密码才能加密</string>
-	<string name="encryption_failed">加密失败</string>
-	<string name="encrypted_message_too_long">加密后消息过长，请缩短内容</string>
-	<string name="transmitted_encrypted">已发送</string>
-	<string name="received_decrypted">已接收</string>
-
-<!-- ========== 信标 ========== -->
-	<plurals name="beacon_started">
-		<item quantity="other">信标已启动，每 %d 分钟发射一次</item>
-	</plurals>
-	<string name="beacon_stopped">信标已停止</string>
-
-	<!-- ========== 联系人 ========== -->
-	<string name="contacts">联系人</string>
-	<string name="contact_note">备注</string>
-	<string name="contact_hint">长按空白处新增，长按条目修改或删除</string>
-	<string name="contact_edit">修改</string>
-	<string name="contact_call_sign_empty">呼号不能为空</string>
-	<string name="contact_limit_reached">联系人已达上限（%1$d）</string>
-	<string name="contact_delete_prompt">确定删除此联系人？</string>
-	<string name="contact_auto_added_at">自动添加于 %1$s</string>
-	<string name="contact_add">新增</string>
-	<string name="contact_add_hint">长按列表项可选中，然后使用修改或删除</string>
-	<string name="contact_select_first">请先长按选中一个联系人</string>
-	<!-- ========== 加密模式 17/18/19 ========== -->
-	<plurals name="enc_strong_bytes_left">
-		<item quantity="other">加密强力(19)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="enc_medium_bytes_left">
-		<item quantity="other">加密均衡(18)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="enc_fast_bytes_left">
-		<item quantity="other">加密快速(17)剩余 %d 字节</item>
-	</plurals>
-	<plurals name="over_capacity_enc">
-		<item quantity="other">超出加密容量 %d 字节（上限 134）</item>
-	</plurals>
-	<string name="transmitting_encrypted">正在加密发送</string>
-	<string name="encrypted_msg_no_password">收到加密消息，未设置密码，已忽略</string>
-	<string name="encrypted_msg_decrypt_failed">收到加密消息，解密失败，已忽略</string>
-	<string name="contact_label">联系人</string>
-	<!-- 网络信标 -->
-	<string name="received_network_beacon">收到网络信标</string>
-	<string name="sent_network_beacon">已发送网络信标</string>
-	<string name="beacon_type">类型</string>
-	<string name="beacon_type_direct">直通</string>
-	<string name="beacon_type_relay">中继</string>
-	<string name="beacon_freq">频率</string>
-	<string name="beacon_tone">亚音</string>
-	<string name="beacon_up_freq">上行频率</string>
-		<string name="beacon_down_freq">下行频率</string>
-	<string name="beacon_distance">直线距离</string>
-	<string name="beacon_config_title">信标配置</string>
-	<string name="beacon_section_voice">无线电信标</string>
-	<string name="beacon_section_net_send">网络信标发送</string>
-	<string name="beacon_section_net_recv">网络信标接收</string>
-	<string name="beacon_interval_min">发送定时（分钟）</string>
-	<string name="beacon_net_send_enabled">发送网络信标</string>
-	<string name="beacon_send_type">发送类型</string>
-	<string name="beacon_position">位置（APRS 经纬度）</string>
-	<string name="beacon_lat">纬度</string>
-	<string name="beacon_lon">经度</string>
-	<string name="beacon_net_recv_enabled">接收网络信标</string>
-	<string name="beacon_recv_radius_km">接收过滤半径（公里）</string>
-	<string name="beacon_recv_window_min">时间过滤（分钟）</string>
-	<plurals name="beacon_comment_too_long">
+<string name="received">已接收</string>
+<string name="transmitted">已发送</string>
+<string name="repeated">已重复</string>
+<string name="preamble_fail">前导码失败</string>
+<string name="preamble_nope">模式 %1$d 不受支持</string>
+    <string name="preamble_ping">收到无线电信标</string>
+    <string name="sent_ping">已发送无线电信标</string>
+<string name="heap_error">内存不足</string>
+<string name="decoding_failed">解码失败</string>
+    <string name="payload_unknown">载荷未知</string>
+<string name="force_quit_prompt">您确定要强制退出应用吗？</string>
+<string name="delete_messages_prompt">您确定要永久删除所有消息吗？</string>
+    <string name="enable_ultrasonic_prompt">您确定要启用超声波频率发送吗？\n\n警告：\n较高的采样率（44.1 和 48 kHz）可使载波频率高于 16 kHz，以用于超声波发送。长时间暴露于高音调声音中，即使您听不见这些声音，也可能损害您的听力。</string>
+<string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_text">为了解码 COFDMTV 编码的文本消息，Rattlegram Plus Plus 需要访问麦克风。访问麦克风被视为敏感权限，您有权知道 Rattlegram Plus Plus 如何使用该访问权限：从麦克风录制的数据仅用于馈送 COFDMTV 解码器和频谱分析仪，以可视化其频率内容。Rattlegram Plus Plus 使用易失性内存中一个非常小的临时缓冲区，并不断用来自麦克风的新数据覆盖该缓冲区。COFDMTV 解码器生成的文本消息是唯一存储在设备持久存储中的数据。</string>
+<string name="about">关于 Rattlegram Plus</string>
+    <string name="about_text">Rattlegram Plus %1$s\nCopyright 2026 BI3BJU\n\n修改自 doodlecomms 的 Rattlegram Plus Plus\nhttps://github.com/doodlecomms/Rattlegram_Plus_Plus\n\n基于 BI3BJU 的 Rattlegram Plus\nhttps://github.com/BI3BJU/Rattlegram_Plus\n\n以及 Rattlegram，Copyright 2022 aicodix GmbH\nhttps://github.com/aicodix/rattlegram\n\n报告问题或提出功能建议：\nhttps://github.com/BI3BJU/Rattlegram_Plus/issues\n\n附加功能：转发、超声波、夜间模式、联系人、加密（使用传输模式 17、18、19）、APRS-IS 网络信标、快捷消息、加密图片、隐藏呼号、防重放保护、后台监听和电台控制。\n\n开源：https://github.com/BI3BJU/Rattlegram_Plus\n\n请阅读本页底部的免责声明。\n\nRattlegram 将短文本消息作为 COFDMTV 编码音频传输，并基于以下开源软件：\n\nOFDM 调制解调器实现和规范：\nhttps://github.com/aicodix/modem\nBSD Zero Clause License\n\nPolar 列表和有序统计解码：\nhttps://github.com/aicodix/code\nBSD Zero Clause License\n\n数字信号处理：\nhttps://github.com/aicodix/dsp\nBSD Zero Clause License\n\n花式报头字体：\nhttp://terminus-font.sourceforge.net\nSIL Open Font License\n\n蓝牙电台音频（SBC 编解码器）：\nhttps://github.com/google/libsbc\nApache License 2.0\n\n二维码：\nhttps://github.com/zxing/zxing\nhttps://github.com/journeyapps/zxing-android-embedded\nApache License 2.0\n\n可选电台控制（Hamlib）：\nhttps://github.com/Hamlib/Hamlib\nGNU Lesser General Public License 2.1 或更高版本。Hamlib 作为独立库（libhamlib.so）包含，并带有 Android 补丁。其源代码、补丁以及重新构建和替换说明：\nhttps://github.com/doodlecomms/Rattlegram_Plus_Plus/tree/main/hamlib\nhttps://github.com/doodlecomms/hamlib-android\n\nUSB 串口（CAT）适配器：\nhttps://github.com/mik3y/usb-serial-for-android\nMIT License, Copyright (c) 2011-2013 Google Inc., Copyright (c) 2013 Mike Wakerly\n\nBTech UV-Pro / Vero VR-N76 蓝牙协议细节来自 HTCommander：\nhttps://github.com/Ylianst/HTCommander\n\n免责声明：\n本软件按“原样”提供，作者不对本软件作出任何保证，包括对适销性和特定用途适用性的所有默示保证。在任何情况下，作者均不对任何特殊、直接、间接或后果性损害或任何因使用、数据或利润损失而导致的损害承担责任，无论是基于合同、过失或其他侵权行为，还是因使用或执行本软件而产生或与之相关。</string>
+<string name="base37_characters">（0–9，A-Z）</string>
+<string name="password">密码</string>
+<string name="password_dialog_title">修改密码</string>
+<string name="generate_random_password">生成随机密码</string>
+    <string name="password_empty_error">密码不能为空</string>
+<string name="password_length_error">密码 UTF-8 字节长度必须在 8 到 256 之间</string>
+<string name="password_updated">密码已更新</string>
+<string name="password_length_hint">密码须为 UTF-8 编码，长度 8-256 字节</string>
+<string name="encrypt_message">加密消息</string>
+<string name="encryption_disabled_no_password">请先设置密码才能加密</string>
+<string name="encryption_failed">加密失败</string>
+<string name="encrypted_message_too_long">加密后消息过长，请缩短内容</string>
+    <string name="transmitted_encrypted">已发送 🔒</string>
+    <string name="received_decrypted">已接收 🔒</string>
+    <plurals name="bytes_left">
+        <item quantity="one">剩余%d字节</item>
+        <item quantity="other">剩余%d字节</item>
+    </plurals>
+    <plurals name="over_capacity_neg">
+        <item quantity="one">超出容量%d字节</item>
+        <item quantity="other">超出容量%d字节</item>
+    </plurals>
+    <string name="location_button">发送位置</string>
+    <string name="location_prefix">📍[geo:</string>
+    <string name="location_format">📍[geo:%.6f,%.6f]</string>
+    <string name="open_map">打开地图</string>
+    <string name="location_acquired">已获取位置</string>
+    <string name="location_failed">获取位置失败。请检查 GPS 或网络。</string>
+    <string name="location_permission_denied">位置权限被拒绝</string>
+    <string name="location_service_disabled">请启用位置服务</string>
+    <string name="location_fetching">正在获取位置…</string>
+    <string name="location_parse_failed">位置解析失败</string>
+    <string name="location_format_error">位置格式无效</string>
+    <string name="location_default_label">位置</string>
+    <string name="no_map_or_browser">没有可用的地图或浏览器应用</string>
+<string name="beacon_stopped">信标已停止</string>
+<string name="contacts">联系人</string>
+<string name="contact_note">备注</string>
+<string name="contact_hint">长按空白处新增，长按条目修改或删除</string>
+<string name="contact_edit">修改</string>
+<string name="contact_call_sign_empty">呼号不能为空</string>
+    <string name="contact_limit_reached">联系人已达上限（100）</string>
+<string name="contact_delete_prompt">确定删除此联系人？</string>
+<string name="contact_auto_added_at">自动添加于 %1$s</string>
+    <string name="remember_password">在此手机上记住密码</string>
+    <string name="password_remembered">密码已更新，并已在此手机上记住</string>
+    <string name="password_remember_failed">密码已更新，但无法安全保存到此手机。下次需要再次输入。</string>
+    <string name="acknowledgments">确认应答</string>
+    <string name="ack_off">关闭</string>
+    <string name="ack_addressed">发送给我的消息</string>
+    <string name="ack_all">所有消息</string>
+    <string name="ack_enable_addressed_prompt">当收到以 @您的呼号 开头的消息时，此手机将在几秒后自动发送一条简短的确认应答（“ACK”加 4 位消息 ID）。您的电台会自动发射。要启用吗？</string>
+    <string name="ack_enable_all_prompt">此手机会为收到的每一条消息自动发送一条简短的确认应答。您的电台会自动发射，若有多个电台这样做，它们可能会同时应答。要启用吗？</string>
+    <string name="ack_needs_call_sign">请先设置您的呼号。确认应答将以您的呼号发送。</string>
+    <string name="ack_sent">已发送确认应答</string>
+    <string name="ack_received">✓ 已由 %1$s 于 %2$s 确认</string>
+    <string name="ack_other">已应答一条消息（非本机消息）</string>
+    <string name="resend_title">再次发送？</string>
+    <string name="resend">发送</string>
+    <string name="resend_unreadable">此消息仍处于加密状态（此手机没有其密码），因此无法再次发送。</string>
+    <string name="resend_picture">要再次发送图片，请点按它并选择“再次发送”。</string>
+    <string name="resend_unencrypted_warning">⚠ 未设置密码，因此此消息将以未加密方式发送。任何监听者都能读取。</string>
+    <string name="picture_button">图片</string>
+    <string name="picture">图片</string>
+    <string name="picture_label">📷 图片</string>
+    <string name="picture_send_title">发送图片</string>
+    <string name="picture_take">拍照</string>
+    <string name="picture_choose">从图库选择</string>
+    <string name="picture_size">大小</string>
+    <string name="picture_size_small">小</string>
+    <string name="picture_size_medium">中</string>
+    <string name="picture_size_large">大</string>
+    <string name="picture_robust">稳健（较慢，适合弱信号）</string>
+    <string name="picture_encrypt">加密图片</string>
+    <string name="picture_encrypt_no_password">加密图片（请先设置密码）</string>
+    <string name="picture_info">%1$.1f KB · %2$d 个分片 + %3$d 个备用 · 约 %4$d:%5$02d 分钟</string>
+    <string name="picture_too_large">图片过大，无法发送。请选择较小的尺寸。</string>
+    <string name="picture_busy">仍在发送。请等发送结束后再试。</string>
+    <string name="picture_load_failed">无法打开该图片</string>
+    <string name="picture_camera_denied">拍照需要相机权限</string>
+    <string name="picture_sending">正在发送第 %1$d 部分（共 %2$d 部分）…</string>
+    <string name="picture_sent">已分成 %1$d 部分发送</string>
+    <string name="picture_stopped">已发送 %1$d/%2$d 部分后停止</string>
+    <string name="picture_stop_prompt">停止发送此图片？</string>
+    <string name="picture_stop">停止</string>
+    <string name="picture_receiving">📷 正在接收图片…已收到 %1$d 部分，共需 %2$d 部分</string>
+    <string name="picture_locked">🔒 加密图片。请设置匹配的密码，然后点击此处。</string>
+    <string name="picture_still_locked">仍无法打开。请检查密码是否与发送方的一致。</string>
+    <string name="picture_corrupt">📷 图片在传输中损坏，无法显示</string>
+    <string name="picture_missing">还缺少 %1$d 个部分。请让发送方点击该图片并选择“重新发送”。</string>
+    <string name="picture_incomplete_old">此图片未完整送达。</string>
+    <string name="picture_missing_file">图片文件已不可用</string>
+    <string name="picture_save">保存到相册</string>
+    <string name="picture_saved">已保存到 Pictures/Rattlegram++</string>
+    <string name="picture_save_failed">无法保存图片</string>
+    <string name="picture_send_again">重新发送</string>
+    <string name="password_show_qr">显示二维码</string>
+    <string name="password_scan_qr">扫描二维码</string>
+    <string name="password_paste">粘贴</string>
+    <string name="password_qr_title">密码二维码</string>
+    <string name="password_qr_warning">任何扫描或拍下此码的人都能读取您的加密消息。请仅向您信任的人出示。</string>
+    <string name="password_qr_failed">无法生成二维码</string>
+    <string name="password_scan_prompt">请将摄像头对准密码二维码</string>
+    <string name="password_scanned">已从二维码填入密码。点击“确定”即可使用。</string>
+    <string name="password_clipboard_empty">没有可粘贴的内容。请先复制密码。</string>
+    <string name="delete_messages_on_close">关闭时删除消息</string>
+    <string name="delete_messages_on_close_prompt">每次关闭应用时，所有消息都将被永久删除。要启用此功能吗？</string>
+    <string name="hide_call_sign">在加密消息中隐藏我的呼号</string>
+    <string name="hide_call_sign_prompt">加密消息、位置、图片和确认应答在空中会显示为 ANONYMOUS。您的呼号在加密内容内部发送，因此只有拥有密码（并运行 Rattlegram++ 1.2 或更高版本）的电台才能看到发送者是谁。为携带呼号，每条消息会少几个字符。\n\n在业余无线电频段上，发射必须表明电台身份，且通常不允许使用加密。请仅在合法的情况下使用此功能。要启用此功能吗？</string>
+    <string name="call_sign_hidden_note">🔒 呼号已隐藏（以 ANONYMOUS 发送）</string>
+    <string name="received_hidden">已接收 🔒（呼号已隐藏）</string>
+    <string name="app_lock">打开应用时锁定</string>
+    <string name="app_lock_title">解锁 Rattlegram++</string>
+    <string name="app_lock_subtitle">使用您的指纹、面容或屏幕锁</string>
+    <string name="app_locked">Rattlegram++ 已锁定</string>
+    <string name="unlock">解锁</string>
+    <string name="app_lock_needs_screen_lock">请先在此手机上设置屏幕锁（PIN 码、图案或密码）。</string>
+    <string name="app_lock_enabled">应用锁已开启。截图和最近任务预览已被阻止。</string>
+    <string name="app_lock_no_screen_lock">应用锁已开启，但此手机未设置屏幕锁，因此无法锁定应用。</string>
+    <string name="wipe_all_data">清除所有数据</string>
+    <string name="wipe_all_data_prompt">永久清除 Rattlegram++ 在此手机上存储的所有内容：所有消息、图片和位置、密码（输入的和已保存的）、您的呼号、联系人和所有设置。应用将关闭。此操作无法撤销。</string>
+    <string name="wipe">清除</string>
+    <plurals name="messages_unlocked">
+        <item quantity="one">已解锁%d条加密消息</item>
+        <item quantity="other">已解锁%d条加密消息</item>
+    </plurals>
+    <string name="salute_button">SALUTE 报告</string>
+    <string name="salute_title">SALUTE 报告</string>
+    <string name="salute_size">S – 规模</string>
+    <string name="salute_size_hint">数量（人员、车辆）</string>
+    <string name="salute_activity">A – 活动</string>
+    <string name="salute_activity_hint">他们在做什么</string>
+    <string name="salute_location">L – 位置</string>
+    <string name="salute_location_hint">网格、经纬度或地标</string>
+    <string name="salute_unit">U – 单位</string>
+    <string name="salute_unit_hint">单位、制服、标识</string>
+    <string name="salute_time">T – 时间</string>
+    <string name="salute_time_hint">发现时间，例如 12:54UTC</string>
+    <string name="salute_equipment">E – 装备</string>
+    <string name="salute_equipment_hint">武器、车辆、装具</string>
+    <string name="salute_from_gps">来自 GPS</string>
+    <string name="salute_now">现在</string>
+    <string name="salute_utc">UTC</string>
+    <string name="salute_local">本地</string>
+    <string name="salute_bytes_left">剩余 %1$d 字节</string>
+    <string name="salute_bytes_left_encrypted">剩余 %1$d 字节（加密）</string>
+    <string name="salute_bytes_over">超出 %1$d 字节。请缩短部分字段。</string>
+    <string name="salute_bytes_over_encrypted">加密消息超出 %1$d 字节。请缩短部分字段。</string>
+    <string name="salute_mgrs_unavailable">此纬度不支持 MGRS；改用经纬度</string>
+    <string-array name="salute_location_formats">
+        <item>经纬度</item>
+        <item>梅登黑德网格</item>
+        <item>MGRS</item>
+    </string-array>
+    <string name="bluetooth_radio">蓝牙电台</string>
+    <string name="rig_control">电台控制（Hamlib）</string>
+    <string name="rig_enable">启用 Hamlib 电台控制</string>
+    <string name="rig_intro">可选。通过 USB 串口（CAT）线缆控制电台：读取和设置其频率，并在每次发射时触发 PTT。保持关闭即可按原方式使用应用。</string>
+    <string name="rig_model">电台型号</string>
+    <string name="rig_model_hint">点击选择，或输入以搜索（例如 FT-857）</string>
+    <string name="rig_model_count">电台型号（Hamlib 支持 %1$d 种；点击查看全部，或输入以搜索）</string>
+    <string name="rig_device">USB 串口（CAT）适配器</string>
+    <string name="rig_no_devices">未插入 USB 串口适配器</string>
+    <string name="rig_baud">波特率（必须与电台的 CAT 速率设置匹配）</string>
+    <string name="rig_baud_hint_ft857">FT-857D：将菜单 19 中的 CAT 速率设置为与上方波特率一致。要从 DATA 插孔发送 Rattlegram 的音频，电台必须处于 PKT 模式：使用 MODE 按钮进行设置，或勾选下方的“将电台设为数据模式”。</string>
+    <string name="rig_cat_ptt">通过 CAT 控制电台发射（PTT）</string>
+    <string name="rig_key_up_delay">松开延迟（毫秒）</string>
+    <string name="rig_data_mode">连接时让电台进入数据模式（例如 FM → PKT），断开后恢复</string>
+    <string name="rig_data_mode_hint">多数电台仅在数据模式（PKT、DIG、USB-D…）下才从数据插孔发送音频。如果音频通过麦克风插孔输入，请关闭此选项。</string>
+    <string name="rig_voice_mode_note">已连接。电台当前处于 %1$s 模式：如果 Rattlegram 的音频通过其数据插孔输入，请将其切换到数据模式（FT-857D 上为 PKT）。</string>
+    <string name="rig_data_mode_none">已连接，但电台的 %1$s 模式没有对应的数据模式。请手动设置其数据模式。</string>
+    <string name="rig_data_mode_failed">已连接，但无法将电台设为数据模式（%1$s）。请手动设置其数据模式（例如 PKT）。</string>
+    <string name="rig_connect">连接</string>
+    <string name="rig_disconnect">断开连接</string>
+    <string name="rig_read">读取</string>
+    <string name="rig_set">设置</string>
+    <string name="rig_frequency_hint">频率（MHz）</string>
+    <string name="rig_frequency">电台频率：%1$s</string>
+    <string name="rig_frequency_unknown">电台频率：不可用</string>
+    <string name="rig_test_ptt">测试 PTT（2 秒）</string>
+    <string name="tune_title">调谐电台</string>
+    <string name="tune_button">调谐…</string>
+    <string name="tune_up">向上调一步</string>
+    <string name="tune_down">向下调一步</string>
+    <string name="tune_step">步进 %1$s</string>
+    <string name="tune_saved">已保存的频率（点按调谐，长按删除）</string>
+    <string name="tune_saved_none">暂无。</string>
+    <string name="tune_save">保存此频率</string>
+    <string name="tune_save_name">名称（可选），例如 Simplex</string>
+    <string name="tune_delete_prompt">要从已保存的频率中删除 %1$s 吗？</string>
+    <string name="tune_reading">正在读取电台…</string>
+    <string name="tune_tuning">正在调谐…</string>
+    <string name="tune_busy">发送期间不可操作：请等待发送结束。</string>
+    <string name="rig_test_ptt_prompt">此操作将在无音频的情况下对电台发射 2 秒，因此会发出载波。请检查频率和功率，并使用天线或假负载。现在发射吗？</string>
+    <string name="rig_state_disconnected">未连接</string>
+    <string name="rig_state_connecting">正在连接…</string>
+    <string name="rig_state_connected">已连接：%1$s</string>
+    <string name="rig_unavailable">Hamlib 无法在此手机上运行（%1$s）。</string>
+    <string name="rig_choose_model">请先选择电台型号。</string>
+    <string name="rig_no_adapter">未插入匹配的 USB 串口适配器。</string>
+    <string name="rig_waiting_permission">当 Android 询问时，请允许访问 USB 适配器。</string>
+    <string name="rig_permission_denied">USB 权限被拒绝，因此未连接电台。</string>
+    <string name="rig_unplugged">USB 适配器已拔出，电台已断开连接。</string>
+    <string name="rig_open_failed">无法连接到电台：%1$s。请检查线缆、型号，以及波特率是否与电台的 CAT 设置相符。</string>
+    <string name="rig_not_connected">电台未连接。</string>
+    <string name="rig_bad_frequency">请输入以 MHz 为单位的频率，例如 145.050</string>
+    <string name="rig_frequency_failed">频率：%1$s</string>
+    <string name="rig_set_frequency_unsupported">此电台型号无法通过 Hamlib 调谐。</string>
+    <string name="rig_ptt_unsupported">此电台型号无法通过 Hamlib CAT 控制发射；请关闭“使用 CAT 控制电台”。</string>
+    <string name="rig_keying">正在控制电台发射…</string>
+    <string name="rig_ptt_failed">未发送：无法控制电台发射（%1$s）。</string>
+    <string name="rig_needs_connection">未发送：Hamlib 电台控制已开启，但电台未连接。请在电台控制（Hamlib）中连接电台，或关闭 Hamlib。</string>
+    <string name="rig_unkey_failed">无法停止电台发射（%1$s）。请检查电台是否已停止发射！</string>
+    <string name="rig_watchdog">电台持续发射时间过长，为安全起见已停止发射。</string>
+    <string name="rig_bt_radio_note">蓝牙电台已连接，因此发送将使用蓝牙电台，Hamlib 不会控制 CAT 电台发射。</string>
+    <string name="radio_connection">连接 / 断开</string>
+    <string name="radio_mute_speaker">静音电台扬声器</string>
+    <string name="radio_connected_muted">已连接到 %1$s。连接期间其扬声器已静音。</string>
+    <string name="radio_disconnected_muted">%1$s 已断开连接。如果其扬声器仍无声，请转动音量旋钮或重新连接。</string>
+    <string name="radio_choose">选择您的电台</string>
+    <string name="radio_connect">连接</string>
+    <string name="radio_disconnect">断开</string>
+    <string name="radio_connecting">正在连接到 %1$s…</string>
+    <string name="radio_connected_to">已连接到 %1$s</string>
+    <string name="radio_connected_tip">已连接到 %1$s。提示：您可以将电台音量调到最低，解码仍可正常工作。</string>
+    <string name="radio_listening">正在通过 %1$s 监听</string>
+    <string name="radio_disconnected">%1$s 已断开连接</string>
+    <string name="radio_connect_failed">无法连接到 %1$s。请确保它已开机，并关闭正在使用它的其他应用（如 HTCommander）。</string>
+    <string name="radio_pair_new">配对新的电台</string>
+    <string name="radio_pair_title">配对您的电台</string>
+    <string name="radio_pair_help">1. 请将 BTECH UV-Pro 置于配对模式（参见电台手册）。处于配对模式时，其指示灯会红绿交替闪烁。\n\n2. 在此手机上打开蓝牙设置并配对电台。它会显示为 UV-PRO。\n\n3. 返回此处并再次选择“蓝牙电台”。</string>
+    <string name="radio_open_bluetooth_settings">打开蓝牙设置</string>
+    <string name="radio_bluetooth_off">请先打开蓝牙</string>
+    <string name="radio_permission_denied">蓝牙权限被拒绝</string>
+    <string name="radio_busy">电台仍在发射</string>
+    <string name="radio_disconnect_first">请先断开蓝牙电台</string>
+    <string name="quick_messages">快捷消息</string>
+    <string name="quick_hint">点按可填入消息框，长按可编辑或删除。</string>
+    <string name="quick_empty">暂无快捷消息。点按“添加”即可创建。</string>
+    <string name="quick_add">添加</string>
+    <string name="quick_new">新建快捷消息</string>
+    <string name="quick_edit">编辑快捷消息</string>
+    <string name="quick_save">保存</string>
+    <string name="quick_label_hint">按钮名称（可选）</string>
+    <string name="quick_text_hint">消息文本</string>
+    <string name="quick_add_location">添加我的位置</string>
+    <string name="quick_confirm">发送前询问</string>
+    <string name="quick_send">发送</string>
+    <string name="quick_times_every">次，每隔</string>
+    <string name="quick_seconds">秒</string>
+    <string name="quick_repeat_hint">最多 5 次，间隔 5 至 600 秒。每条都作为单独的消息发出。请在它们之间留出发送本身和回复所需的时间。</string>
+    <string name="quick_bytes">%1$d / %2$d 字节</string>
+    <string name="quick_bytes_location">%1$d / %2$d 字节，已为位置预留空间</string>
+    <string name="quick_too_long">超出 %1$d 字节</string>
+    <string name="quick_needs_content">请输入消息，或勾选“添加我的位置”</string>
+    <string name="quick_delete_prompt">删除快捷消息“%1$s”？</string>
+    <string name="quick_send_prompt">发送“%1$s”？</string>
+    <string name="quick_send_detail_location">已添加您的当前位置。</string>
+    <string name="quick_send_detail_encrypted">已加密发送。</string>
+    <string name="quick_send_detail_repeats">已发送 %1$d 次，间隔 %2$d 秒。</string>
+    <string name="quick_no_location">无法获取您的位置，因此未附带位置信息。</string>
+    <string name="quick_repeat_pending">将在 %1$d 秒后再次发送（第 %2$d 次，共 %3$d 次）</string>
+    <string name="quick_stop_repeats">停止重复发送</string>
+    <string name="quick_repeats_stopped">已停止重复发送</string>
+    <string name="quick_busy">仍在发送，请稍后再试</string>
+    <string name="replay_protection">防重放保护</string>
+    <string name="replay_explanation">即使有人录下您的一条加密消息，也无法读取其中的内容，但可以在之后重放这段录音，例如重复一条旧的“到北门来”。开启防重放保护后，您发送的每条加密消息都会在加密内容中隐藏携带其发送时间。此后，加密消息只有在最近发送时才会被接受，并且每条只接受一次。</string>
+    <string name="replay_enable">拒绝过期和重放的加密消息</string>
+    <string name="replay_window_title">接受在此时间范围内发送的消息：</string>
+    <string name="replay_window_choice">与本手机时钟相差 %1$s</string>
+    <string name="replay_clock">本手机时钟：%1$s UTC</string>
+    <string name="replay_requirements">请在群组内所有电台上都开启此功能：不带时间的加密消息会被拒绝，并且 1.5 之前的 Rattlegram++ 会在使用该功能的电台所发消息的开头显示简短的 ~T: 代码。各手机的时钟相互偏差必须在上面所选的时间范围内（时区无关）；请使用此处显示的时钟进行比对。中继台在原消息之后不久转发的副本会被当作重复消息丢弃。图片不受保护。</string>
+    <string name="replay_needs_password">防重放保护仅适用于加密消息；请先设置密码（危险区域 → 密码）</string>
+    <string name="replay_no_stamp">防重放保护：来自 %1$s 的消息中没有时间信息</string>
+    <string name="replay_too_old">防重放保护：%1$s，已过期 %2$d 秒</string>
+    <string name="replay_from_future">防重放保护：%1$s，比时钟超前 %2$d 秒</string>
+    <string name="replay_replayed">防重放保护：来自 %1$s 的重复消息</string>
+    <plurals name="replay_not_unlocked">
+        <item quantity="one">有%d条加密消息到达时已过旧，仍保持锁定（防重放保护）</item>
+        <item quantity="other">有%d条加密消息到达时已过旧，仍保持锁定（防重放保护）</item>
+    </plurals>
+    <string name="receive_filters">接收过滤</string>
+    <string name="filter_duplicates">忽略重复副本</string>
+    <string name="filter_duplicates_hint">10 分钟内来自同一电台的同一条消息只显示一次，例如中继台再次转发时。</string>
+    <string name="filter_unencrypted">忽略未加密消息</string>
+    <string name="filter_unencrypted_hint">仅显示加密消息、位置和图片；未加密消息和无线电信标会被丢弃。暂时无法打开的加密消息会被保留，以便您输入密码后解锁。确认应答仍然计入。</string>
+    <string name="filter_contacts">仅显示来自我的联系人的消息</string>
+    <string name="filter_contacts_hint">来自不在联系人中的呼号的消息会被丢弃，新的呼号也不会再被自动添加到联系人。隐藏呼号会在消息解密后再检查；无法解密的消息会被丢弃。</string>
+    <string name="filter_own_call">忽略我自己的呼号</string>
+    <string name="filter_own_call_hint">丢弃以您的呼号到达的消息，例如您自己的消息经中继台返回时。</string>
+    <string name="filter_note">被过滤的消息不会显示、不会应答，也不会由中继模式转发；状态行会说明原因。呼号只是发送者输入的文本，因此这些过滤只能减少杂乱，不能证明消息是谁发送的。只有加密才能做到这一点。</string>
+    <string name="filter_unencrypted_needs_password">请先设置密码（危险区域 → 密码），否则所有消息都会被丢弃。</string>
+    <string name="filter_contacts_empty">联系人为空，因此在您添加联系人之前，所有消息都会被丢弃。</string>
+    <string name="filtered_duplicate">已忽略来自 %1$s 的重复消息</string>
+    <string name="filtered_unencrypted">已忽略来自 %1$s 的未加密消息</string>
+    <string name="filtered_not_contact">已忽略来自 %1$s 的消息（不在联系人中）</string>
+    <string name="filtered_own_call">已忽略带有我的呼号的消息</string>
+    <string name="notifications">通知</string>
+    <string name="notify_messages">新消息时通知</string>
+    <string name="notify_sound_settings">声音和振动…</string>
+    <string name="notify_channel">新消息</string>
+    <string name="notify_channel_description">应用不在屏幕上时收到的消息</string>
+    <string name="notify_new_message">新消息</string>
+    <string name="notify_from">来自 %1$s 的消息</string>
+    <string name="notify_locked">加密消息（需要密码）</string>
+    <string name="notify_picture">📷 图片</string>
+    <string name="notify_permission_denied">通知权限被拒绝，因此通知保持关闭</string>
+    <string name="notify_blocked">在 Android 设置中已关闭此应用的通知；请在那里重新开启</string>
+    <string name="notify_settings_failed">无法打开通知设置</string>
+    <string name="background_listening">后台监听</string>
+    <string name="background_listen">在屏幕关闭时继续监听</string>
+    <string name="battery_settings">电池设置…</string>
+    <string name="battery_settings_failed">无法打开电池设置</string>
+    <string name="background_listening_prompt">应用在屏幕关闭或前台为其他应用时仍会继续接收，并仍会按设置发送确认应答、重复消息和信标。监听期间会显示一条通知；点按其中的“停止”可在您再次打开应用之前暂停监听。关闭应用（在最近任务中划掉或强制退出）也会停止监听。\n\n这会消耗更多电量。在某些手机上（包括 Samsung），请在电池设置…中将应用设为“不受限制”，以免 Android 停止它。\n\n开启应用锁后，如果您离开超过一分钟再回来，也会要求解锁。\n\n要启用此功能吗？</string>
+    <string name="background_channel">后台监听</string>
+    <string name="background_channel_description">应用在后台持续监听时显示</string>
+    <string name="background_notification_title">正在后台监听</string>
+    <string name="background_notification_text">Rattlegram++ 正在接收。点按以打开。</string>
+    <string name="background_stop">停止</string>
+    <string name="show_input_level">显示输入电平</string>
+    <string name="input_level">输入电平</string>
+    <string name="level_format">%1$d dB · %2$s</string>
+    <string name="level_silent">无信号输入</string>
+    <string name="level_low">低</string>
+    <string name="level_good">良好</string>
+    <string name="level_loud">较响</string>
+    <string name="level_clipping">过响（削波）</string>
+<string name="aprs_call_sign_invalid">呼号长度须为 3-9 位才能使用 APRS 信标</string>
+<string name="aprs_closed">%1$s 已断开连接，切换服务器</string>
+<string name="aprs_filter_refresh">位置已变化，正在重建 APRS 过滤器</string>
+<string name="aprs_no_position">未获取定位，网络信标未发送</string>
+<string name="aprs_receiving">正在从 %1$s 接收，过滤器 %2$s</string>
+<string name="aprs_recv_error">从 %1$s 接收出错：%2$s</string>
+<string name="aprs_send_error">网络信标发送错误：%1$s</string>
+<string name="aprs_send_failed">网络信标发送失败</string>
+<string name="beacon_audio_send_enabled">发送无线电信标</string>
+<string name="beacon_button">信标按钮</string>
+<plurals name="beacon_comment_too_long">
 		<item quantity="other">网络信标备注超过 %d 字符</item>
 	</plurals>
-
-	<string name="beacon_interval_range">范围 1~10 分钟</string>
-	<string name="beacon_radius_range">范围 1~100 公里</string>
-	<string name="beacon_window_range">范围 1~1440 分钟</string>
-
-	<string name="beacon_button">信标按钮</string>
-	<string name="call_sign_invalid">呼号非法：仅允许 0-9 和 A-Z，不含空格，最长 9 字符</string>
-	<string name="beacon_freq_range">范围 3.000~999.999 MHz</string>
-	<string name="beacon_tone_range">范围 50.0~300.0 Hz</string>
-
-	<!-- ===== i18n：日期时间格式（可按语言覆盖） ===== -->
-	<string name="date_time_format">yyyy-MM-dd HH:mm:ss</string>
-	<string name="date_format">yyyy-MM-dd</string>
-	<string name="time_format">HH:mm</string>
-
-	<!-- ===== 网络信标渲染 ===== -->
-	<!-- title_line/title_message 的 " - " 分隔符与 MessageAdapter.isSentFailure() 耦合，翻译时不要改动 -->
-	<string name="beacon_header">%1$s - %2$s - %3$s</string>
-	<string name="beacon_field">%1$s：%2$s</string>
-	<string name="beacon_value_mhz">%1$sMHz</string>
-	<string name="beacon_value_hz">%1$sHz</string>
-	<string name="beacon_value_km">%1$d 公里</string>
-
-	<!-- ===== APRS-IS 状态 ===== -->
-	<string name="aprs_send_failed">网络信标发送失败</string>
-	<string name="aprs_send_error">网络信标发送错误：%1$s</string>
-	<string name="aprs_receiving">正在从 %1$s 接收，过滤器 %2$s</string>
-	<string name="aprs_closed">%1$s 已断开连接，切换服务器</string>
-	<string name="aprs_recv_error">从 %1$s 接收出错：%2$s</string>
-	<!-- ===== 信标：无线电开关与保护 ===== -->
-	<string name="beacon_audio_send_enabled">发送无线电信标</string>
-	<string name="beacon_nothing_enabled">未启用任何信标</string>
-	<string name="transmitting_busy">正在发送，请稍候</string>
-	<string name="aprs_no_position">未获取定位，网络信标未发送</string>
-	<string name="aprs_filter_refresh">位置已变化，正在重建 APRS 过滤器</string>
-
-	<!-- ===== APRS 信标呼号长度限制与无亚音显示 ===== -->
-	<string name="aprs_call_sign_invalid">呼号长度须为 3-9 位才能使用 APRS 信标</string>
-	<string name="beacon_no_tone">无亚音</string>
-
+<string name="beacon_config_title">信标配置</string>
+<string name="beacon_distance">直线距离</string>
+<string name="beacon_down_freq">下行频率</string>
+<string name="beacon_field">%1$s：%2$s</string>
+<string name="beacon_freq">频率</string>
+<string name="beacon_freq_range">范围 3.000~999.999 MHz</string>
+<string name="beacon_header">%1$s - %2$s - %3$s</string>
+<string name="beacon_interval_min">发送定时（分钟）</string>
+<string name="beacon_interval_range">范围 1~10 分钟</string>
+<string name="beacon_lat">纬度</string>
+<string name="beacon_lon">经度</string>
+<string name="beacon_net_recv_enabled">接收网络信标</string>
+<string name="beacon_net_send_enabled">发送网络信标</string>
+<string name="beacon_no_tone">无亚音</string>
+<string name="beacon_nothing_enabled">未启用任何信标</string>
+<string name="beacon_position">位置（APRS 经纬度）</string>
+    <string name="beacon_radius_range">范围 1~20000 公里</string>
+<string name="beacon_recv_radius_km">接收过滤半径（公里）</string>
+<string name="beacon_recv_window_min">时间过滤（分钟）</string>
+<string name="beacon_section_net_recv">网络信标接收</string>
+<string name="beacon_section_net_send">网络信标发送</string>
+<string name="beacon_section_voice">无线电信标</string>
+<string name="beacon_send_type">发送类型</string>
+<plurals name="beacon_started">
+		<item quantity="other">信标已启动，每 %d 分钟发射一次</item>
+	</plurals>
+<string name="beacon_tone">亚音</string>
+<string name="beacon_tone_range">范围 50.0~300.0 Hz</string>
+<string name="beacon_type">类型</string>
+<string name="beacon_type_direct">直通</string>
+<string name="beacon_type_relay">中继</string>
+<string name="beacon_up_freq">上行频率</string>
+<string name="beacon_value_hz">%1$sHz</string>
+<string name="beacon_value_km">%1$d 公里</string>
+<string name="beacon_value_mhz">%1$sMHz</string>
+    <string name="beacon_window_range">范围 10~1440 分钟</string>
+<string name="call_sign_invalid">呼号非法：仅允许 0-9 和 A-Z，不含空格，最长 9 字符</string>
+<string name="date_format">yyyy-MM-dd</string>
+<string name="received_network_beacon">收到网络信标</string>
+<string name="sent_network_beacon">已发送网络信标</string>
+<string name="time_format">HH:mm</string>
+    <plurals name="enc_strong_bytes_left">
+        <item quantity="one">加密19：剩余%d字节</item>
+        <item quantity="other">加密19：剩余%d字节</item>
+    </plurals>
+    <plurals name="enc_medium_bytes_left">
+        <item quantity="one">加密18：剩余%d字节</item>
+        <item quantity="other">加密18：剩余%d字节</item>
+    </plurals>
+    <plurals name="enc_fast_bytes_left">
+        <item quantity="one">加密17：剩余%d字节</item>
+        <item quantity="other">加密17：剩余%d字节</item>
+    </plurals>
+    <plurals name="over_capacity_enc">
+        <item quantity="one">超出%d字节（上限134）</item>
+        <item quantity="other">超出%d字节（上限134）</item>
+    </plurals>
+    <string name="encrypt_short">加密</string>
 </resources>
