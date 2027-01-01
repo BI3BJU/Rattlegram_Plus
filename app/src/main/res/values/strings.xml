@@ -490,7 +490,7 @@ The resulting text message from the COFDMTV decoder is the only data that gets s
     <string name="beacon_freq_range">Range: 3.000~999.999 MHz</string>
     <string name="beacon_header">%1$s - %2$s - %3$s</string>
     <string name="beacon_interval_min">Send interval (minutes)</string>
-    <string name="beacon_interval_range">Range: 1-10 minutes</string>
+    <string name="beacon_interval_range">Range: 1-1440 minutes</string>
     <string name="beacon_lat">Latitude</string>
     <string name="beacon_lon">Longitude</string>
     <string name="beacon_net_recv_enabled">Receive network beacon</string>
@@ -498,7 +498,7 @@ The resulting text message from the COFDMTV decoder is the only data that gets s
     <string name="beacon_no_tone">No tone</string>
     <string name="beacon_nothing_enabled">No beacon enabled</string>
     <string name="beacon_position">Position (APRS lat/lon)</string>
-    <string name="beacon_radius_range">Range: 1-20000 km</string>
+    <string name="beacon_radius_range">Range: 1-20 km</string>
     <string name="beacon_recv_radius_km">Receive radius (km)</string>
     <string name="beacon_recv_window_min">Time window (minutes)</string>
     <string name="beacon_section_net_recv">Network beacon receiving</string>
@@ -518,7 +518,7 @@ The resulting text message from the COFDMTV decoder is the only data that gets s
     <string name="beacon_value_hz">%1$sHz</string>
     <string name="beacon_value_km">%1$d km</string>
     <string name="beacon_value_mhz">%1$sMHz</string>
-    <string name="beacon_window_range">Range: 10-1440 minutes</string>
+    <string name="beacon_window_range">Range: 4-1440 minutes</string>
     <string name="call_sign_invalid">Invalid call sign: use 0-9 and A-Z only, no spaces, max 9 chars</string>
     <string name="date_format">yyyy-MM-dd</string>
     <string name="received_network_beacon">Received network beacon</string>

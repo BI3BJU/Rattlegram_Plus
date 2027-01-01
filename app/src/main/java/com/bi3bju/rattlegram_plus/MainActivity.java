@@ -267,6 +267,10 @@ public class MainActivity extends AppCompatActivity {
     private Handler beaconHandler;
     private Runnable beaconRunnable;
     private boolean beaconRunning = false;
+    private boolean beaconSingleAudio = false;
+    private boolean beaconSingleNetwork = false;
+    private Runnable beaconSingleOffRunnable;
+    private static final long SINGLE_BEACON_LIGHT_MS = 1500L;
     // Network beacon client (high-level interface with internal threads)
     private Aprs aprs;
     private double beaconLat = 0.0;
@@ -281,8 +285,8 @@ public class MainActivity extends AppCompatActivity {
     private int netDownFreqKhz = 437800;
     private double netDownToneHz = 0.0;
     private boolean netRecvEnabled = true;
-    private int netRecvRadiusKm = 10;
-    private int netRecvWindowMin = 10;
+    private int netRecvRadiusKm = 20;
+    private int netRecvWindowMin = 4;
     private long beaconIntervalMs = 60 * 1000L; // configurable, default 1 minute
 
     // Call sign menu item reference
@@ -2409,8 +2413,46 @@ public class MainActivity extends AppCompatActivity {
 
     private void updateBeaconButton() {
         if (beaconButton == null) return;
-        int color = ContextCompat.getColor(this, beaconRunning ? R.color.beacon_green : R.color.gray);
-        beaconButton.setColorFilter(color);
+        // Network beacon activity has priority when the audio/voice and network channels differ.
+        boolean networkAuto = beaconRunning && netSendEnabled && canUseAprsBeacon();
+        boolean audioAuto = beaconRunning && audioBeaconEnabled;
+        int colorRes;
+        if (networkAuto || beaconSingleNetwork) {
+            colorRes = networkAuto ? R.color.beacon_green_dark : R.color.beacon_green;
+        } else if (audioAuto || beaconSingleAudio) {
+            colorRes = audioAuto ? R.color.beacon_green_dark : R.color.beacon_green;
+        } else {
+            colorRes = R.color.gray;
+        }
+        beaconButton.setColorFilter(ContextCompat.getColor(this, colorRes));
+    }
+
+    /** Show the light-green single-send highlight briefly. */
+    private void showBeaconSingleLight(boolean audio, boolean network) {
+        if (beaconHandler == null) return;
+        beaconSingleAudio = audio;
+        beaconSingleNetwork = network;
+        if (beaconSingleOffRunnable != null)
+            beaconHandler.removeCallbacks(beaconSingleOffRunnable);
+        beaconSingleOffRunnable = () -> {
+            beaconSingleAudio = false;
+            beaconSingleNetwork = false;
+            beaconSingleOffRunnable = null;
+            if (!beaconRunning)
+                updateBeaconButton();
+        };
+        beaconHandler.postDelayed(beaconSingleOffRunnable, SINGLE_BEACON_LIGHT_MS);
+        updateBeaconButton();
+    }
+
+    /** Clear the transient single-send highlight. */
+    private void clearBeaconSingleLight() {
+        beaconSingleAudio = false;
+        beaconSingleNetwork = false;
+        if (beaconHandler != null && beaconSingleOffRunnable != null) {
+            beaconHandler.removeCallbacks(beaconSingleOffRunnable);
+            beaconSingleOffRunnable = null;
+        }
     }
 
     private void startBeacon() {
@@ -2426,6 +2468,7 @@ public class MainActivity extends AppCompatActivity {
             }
             return;
         }
+        clearBeaconSingleLight();
         beaconRunning = true;
         // Send once immediately; the audio and network paths each follow their own switch
         if (audioBeaconEnabled)
@@ -2465,6 +2508,7 @@ public class MainActivity extends AppCompatActivity {
             beaconRunnable = null;
         }
         if (aprs != null) aprs.stopSending();
+        clearBeaconSingleLight();
         setStatus(getString(R.string.beacon_stopped));
         updateBeaconButton();
     }
@@ -2497,6 +2541,7 @@ public class MainActivity extends AppCompatActivity {
             }
             return;
         }
+        showBeaconSingleLight(audioBeaconEnabled, netAllowed);
         if (audioBeaconEnabled)
             transmitMessage("", false);
         if (netAllowed && aprs != null) {
@@ -2509,7 +2554,7 @@ public class MainActivity extends AppCompatActivity {
     private void loadBeaconSettings() {
         SharedPreferences pref = getPreferences(Context.MODE_PRIVATE);
         int intervalMin = pref.getInt("beaconIntervalMin", 1);
-        beaconIntervalMs = clamp(intervalMin, 1, 10) * 60000L;
+        beaconIntervalMs = clamp(intervalMin, 1, 1440) * 60000L;
         netIsRelay = pref.getBoolean("netIsRelay", false);
         netFreqKhz = clamp(pref.getInt("netFreqKhz", 435000), 3000, 999999);
         netToneHz = clampTone(parseDoubleOr(pref.getString("netToneHz", "0"), 0.0));
@@ -2519,8 +2564,8 @@ public class MainActivity extends AppCompatActivity {
         netDownToneHz = clampTone(parseDoubleOr(pref.getString("netDownToneHz", "0"), 0.0));
         beaconLat = parseDoubleOr(pref.getString("beaconLat", "0"), 0.0);
         beaconLon = parseDoubleOr(pref.getString("beaconLon", "0"), 0.0);
-        netRecvRadiusKm = clamp(pref.getInt("netRecvRadiusKm", 10), 1, 20000);
-        netRecvWindowMin = clamp(pref.getInt("netRecvWindowMin", 10), 10, 1440);
+        netRecvRadiusKm = clamp(pref.getInt("netRecvRadiusKm", 20), 1, 20);
+        netRecvWindowMin = clamp(pref.getInt("netRecvWindowMin", 4), 4, 1440);
     }
 
     /** Sync current network beacon settings into Aprs.Config. */
@@ -2715,9 +2760,9 @@ public class MainActivity extends AppCompatActivity {
         final EditText radiusEdit = view.findViewById(R.id.beacon_recv_radius_edit);
         final EditText windowEdit = view.findViewById(R.id.beacon_recv_window_edit);
 
-        intervalEdit.setText(String.valueOf(clamp((int) (beaconIntervalMs / 60000L), 1, 10)));
-        radiusEdit.setText(String.valueOf(clamp(netRecvRadiusKm, 1, 20000)));
-        windowEdit.setText(String.valueOf(clamp(netRecvWindowMin, 10, 1440)));
+        intervalEdit.setText(String.valueOf(clamp((int) (beaconIntervalMs / 60000L), 1, 1440)));
+        radiusEdit.setText(String.valueOf(clamp(netRecvRadiusKm, 1, 20)));
+        windowEdit.setText(String.valueOf(clamp(netRecvWindowMin, 4, 1440)));
 
         audioCheck.setChecked(audioBeaconEnabled);
         netSendCheck.setChecked(netSendEnabled);
@@ -2783,16 +2828,16 @@ public class MainActivity extends AppCompatActivity {
 
                 int intervalMin = 1;
                 try { intervalMin = Integer.parseInt(intervalEdit.getText().toString().trim()); } catch (Exception ignored) {}
-                intervalMin = clamp(intervalMin, 1, 10);
+                intervalMin = clamp(intervalMin, 1, 1440);
                 beaconIntervalMs = intervalMin * 60000L;
 
-                int radiusVal = 10;
+                int radiusVal = 20;
                 try { radiusVal = Integer.parseInt(radiusEdit.getText().toString().trim()); } catch (Exception ignored) {}
-                radiusVal = clamp(radiusVal, 1, 20000);
+                radiusVal = clamp(radiusVal, 1, 20);
 
-                int windowVal = 10;
+                int windowVal = 4;
                 try { windowVal = Integer.parseInt(windowEdit.getText().toString().trim()); } catch (Exception ignored) {}
-                windowVal = clamp(windowVal, 10, 1440);
+                windowVal = clamp(windowVal, 4, 1440);
 
                 audioBeaconEnabled = audioCheck.isChecked();
                 netSendEnabled = netSendCheck.isChecked();

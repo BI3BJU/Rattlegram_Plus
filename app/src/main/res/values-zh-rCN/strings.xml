@@ -457,7 +457,7 @@
 <string name="beacon_freq_range">范围 3.000~999.999 MHz</string>
 <string name="beacon_header">%1$s - %2$s - %3$s</string>
 <string name="beacon_interval_min">发送定时（分钟）</string>
-<string name="beacon_interval_range">范围 1~10 分钟</string>
+<string name="beacon_interval_range">范围 1~1440 分钟</string>
 <string name="beacon_lat">纬度</string>
 <string name="beacon_lon">经度</string>
 <string name="beacon_net_recv_enabled">接收网络信标</string>
@@ -465,7 +465,7 @@
 <string name="beacon_no_tone">无亚音</string>
 <string name="beacon_nothing_enabled">未启用任何信标</string>
 <string name="beacon_position">位置（APRS 经纬度）</string>
-    <string name="beacon_radius_range">范围 1~20000 公里</string>
+    <string name="beacon_radius_range">范围 1~20 公里</string>
 <string name="beacon_recv_radius_km">接收过滤半径（公里）</string>
 <string name="beacon_recv_window_min">时间过滤（分钟）</string>
 <string name="beacon_section_net_recv">网络信标接收</string>
@@ -484,7 +484,7 @@
 <string name="beacon_value_hz">%1$sHz</string>
 <string name="beacon_value_km">%1$d 公里</string>
 <string name="beacon_value_mhz">%1$sMHz</string>
-    <string name="beacon_window_range">范围 10~1440 分钟</string>
+    <string name="beacon_window_range">范围 4~1440 分钟</string>
 <string name="call_sign_invalid">呼号非法：仅允许 0-9 和 A-Z，不含空格，最长 9 字符</string>
 <string name="date_format">yyyy-MM-dd</string>
 <string name="received_network_beacon">收到网络信标</string>

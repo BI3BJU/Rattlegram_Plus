@@ -121,8 +121,8 @@ public class Aprs {
         public double lat = 0.0;
         public double lon = 0.0;
         public boolean recvEnabled = true;
-        public int recvRadiusKm = 1;
-        public int recvWindowMin = 10;
+        public int recvRadiusKm = 20;
+        public int recvWindowMin = 4;
     }
 
     // ------------------------------------------------------------------

@@ -50,13 +50,6 @@
         android:layout_marginBottom="2dp" />
 
     <!-- Block 1: Voice beacon -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/beacon_section_voice"
-        android:textStyle="bold"
-        android:paddingTop="2dp" />
-
     <CheckBox
         android:id="@+id/audio_beacon_checkbox"
         android:layout_width="match_parent"
@@ -71,12 +64,6 @@
         android:layout_marginBottom="2dp" />
 
     <!-- Block 2: Network beacon sending -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/beacon_section_net_send"
-        android:textStyle="bold" />
-
     <CheckBox
         android:id="@+id/net_send_checkbox"
         android:layout_width="match_parent"
@@ -310,12 +297,6 @@
         android:layout_marginBottom="2dp" />
 
     <!-- Block 3: Network beacon receiving -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/beacon_section_net_recv"
-        android:textStyle="bold" />
-
     <CheckBox
         android:id="@+id/net_recv_checkbox"
         android:layout_width="match_parent"
@@ -340,7 +321,7 @@
             android:layout_height="wrap_content"
             android:inputType="number"
             android:gravity="center"
-            tools:text="10"
+            tools:text="20"
             android:textSize="16sp" />
     </LinearLayout>
 
@@ -369,7 +350,7 @@
             android:layout_height="wrap_content"
             android:inputType="number"
             android:gravity="center"
-            tools:text="10"
+            tools:text="4"
             android:textSize="16sp" />
     </LinearLayout>
 

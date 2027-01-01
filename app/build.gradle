@@ -5,8 +5,8 @@ plugins {
 // Release signing key: keystore.properties in the project root (never committed, see .gitignore)
 // with storeFile, storePassword, keyAlias and keyPassword. Without it, release builds use the debug key.
 // Version and APK name follow the same scheme as Rattlegram Plus (1.18.YYMMDD / date-based APK).
-def appVersionName = "1.18.261228"
-def appVersionCode = 23
+def appVersionName = "1.18.270101"
+def appVersionCode = 24
 def apkVersionDate = appVersionName.tokenize('.').last()
 def keystorePropertiesFile = rootProject.file('keystore.properties')
 def keystoreProperties = new Properties()

@@ -22,7 +22,7 @@ This build is based on [Rattlegram Plus Plus](https://github.com/doodlecomms/Rat
 
 It builds on [Rattlegram Plus](https://github.com/BI3BJU/Rattlegram_Plus) by BI3BJU and the original [Rattlegram](https://github.com/aicodix/rattlegram) by aicodix. It uses the Rattlegram Plus application ID (`com.bi3bju.rattlegram_plus`), so installing it updates or replaces an existing Rattlegram Plus installation instead of installing alongside it.
 
-**Current source version: 1.18.261228 (versionCode 23).**
+**Current source version: 1.18.270101 (versionCode 24).**
 
 ## Main features
 
@@ -73,8 +73,8 @@ The encrypted mode is selected automatically from the message length. Optional h
 
 ### 📻 Radio beacon
 
-- **Single-tap** the bell button at the bottom-left: if the loop is not running, send one ping; if the loop is running, stop it. A single ping does not start the loop, so the button does not turn green.
-- **Double-tap** the bell button to start the automatic loop: one ping immediately, then once per configured interval (1–10 minutes, default 1 minute). Double-tapping while looping is ignored.
+- **Single-tap** the bell button at the bottom-left: if the loop is not running, send one ping; if the loop is running, stop it. A single ping does not start the loop; the button shows light green briefly during the single send and then returns to gray. The automatic loop keeps the button deep green.
+- **Double-tap** the bell button to start the automatic loop: one ping immediately, then once per configured interval (1–1440 minutes, default 1 minute). Double-tapping while looping is ignored.
 - **Long-press** the bell button to open **Beacon Configuration**; this does not change the loop state.
 - The **Send radio beacon** checkbox (default on) controls whether single-tap and loop pings transmit audio.
 - The three beacon switches start from defaults on every launch: **Send radio beacon** on, **Send network beacon** off, **Receive network beacon** on. The remaining beacon parameters (interval, frequencies, tone, position, radius, time window, direct/relay) are saved.
@@ -84,10 +84,11 @@ The encrypted mode is selected automatically from the message length. Optional h
 
 - Open **Beacon Configuration** with a long-press on the bell.
 - **Send network beacon** (off by default): choose **Direct** or **Relay**, then enter the frequency and tone (direct), the uplink/downlink frequencies and downlink tone (relay), the APRS position and the shared send interval. Frequencies are sent as six-digit kHz (`003000`–`999999`); tones are four-digit 0.1 Hz values (`0500`–`3000`, i.e. 50.0–300.0 Hz), or empty for no tone. Sending requires a 3–9 character call sign.
-- **Receive network beacon** (on by default): the app receives beacons pushed by an APRS-IS server over a persistent TCP connection, filtered by receive radius (1–20000 km). The time window (10–1440 minutes) is applied locally. The server-side filter also uses the receiver's position and radius, so only beacons inside the radius are delivered.
+- **Receive network beacon** (on by default): the app receives beacons pushed by an APRS-IS server over a persistent TCP connection, filtered by receive radius (1–20 km; default 20 km). The time window (4–1440 minutes; default 4 minutes) is applied locally. The server-side filter also uses the receiver's position and radius, so only beacons inside the radius are delivered. Existing saved values of these settings are not migrated; values outside the new ranges are limited to the allowed ranges.
 - A network beacon is sent only when a position is known. If latitude/longitude are 0,0 (no GPS fix), the send is skipped and a hint is shown. On every app launch the app requests one fresh location fix and keeps periodic location updates.
 - When the position or receive radius changes significantly, the APRS-IS filter is refreshed automatically (throttled to once per 30 seconds; reconnects after about 5 seconds).
 - Radio and network beacons coexist and are controlled independently.
+- The network/APRS channel is independent of the audio channel (microphone, speaker and Bluetooth radio): sending or receiving network beacons alone does not start, stop or block audio transmission or reception. When the audio and network channels have different active modes, the shared bell button follows the network channel.
 
 ## How the modem works
 
@@ -197,7 +198,7 @@ The modem is the native C++ COFDM implementation in `app/src/main/cpp/`, built i
 3. Install and open the app.
 4. Grant microphone and location permissions when prompted.
 
-The app requires Android 7.0 (API 24) or newer. Because it uses the Rattlegram Plus application ID, it updates/replaces Rattlegram Plus rather than installing beside it. The current source version is 1.18.261228.
+The app requires Android 7.0 (API 24) or newer. Because it uses the Rattlegram Plus application ID, it updates/replaces Rattlegram Plus rather than installing beside it. The current source version is 1.18.270101.
 
 ## Building from source
 

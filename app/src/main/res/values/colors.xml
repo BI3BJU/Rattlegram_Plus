@@ -6,7 +6,8 @@
     <color name="thin">#FFE0E0E0</color>
     <color name="white">#FFFFFFFF</color>
     <color name="tint">#FF000000</color>
-    <color name="beacon_green">#00E676</color>   <!-- Green shown while the beacon is on -->
+    <color name="beacon_green">#00E676</color>   <!-- Light green shown briefly during a single beacon send -->
+    <color name="beacon_green_dark">#2E7D32</color>   <!-- Deep green shown while the automatic beacon loop is running -->
     <!-- Input level meter zones -->
     <color name="level_silent">#FF9E9E9E</color>
     <color name="level_low">#FFFFB300</color>
